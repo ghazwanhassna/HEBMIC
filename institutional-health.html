@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Institutional Health &amp; Change Readiness | Designing the Future University</title>
+  <meta name="description" content="Activate your engine of change. Faculty satisfaction assessment, organizational diagnostics, change readiness and shared governance for higher education institutions.">
+  <link rel="canonical" href="https://designingthefutureuniversity.com/institutional-health.html">
+  <meta property="og:title" content="Institutional Health &amp; Change Readiness | Designing the Future University">
+  <meta property="og:description" content="Understand your faculty. Diagnose your institutional culture. Build your capacity for transformation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://designingthefutureuniversity.com/institutional-health.html">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google tag (gtag.js) — consistent with the existing website -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FE141B1GD9"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FE141B1GD9');</script>
+  <style>
+    /* Page-specific styles; existing site-wide styles remain unchanged. */
+    .ih {--ih-navy:#18354a;--ih-ink:#20394b;--ih-muted:#526775;--ih-teal:#28746e;--ih-gold:#c6a16b;--ih-line:#dce5e9;--ih-soft:#f3f7f8;--ih-white:#fff;line-height:1.65;overflow-wrap:break-word;}
+    .ih * {box-sizing:border-box;}
+    .ih .container {max-width:1180px;margin-inline:auto;width:calc(100% - 48px);}
+    .ih section[id] {scroll-margin-top:100px;}
+    .ih .ih-section {padding:clamp(44px,6vw,78px) 0;}
+    .ih .ih-soft {background:var(--ih-soft);border-block:1px solid var(--ih-line);}
+    .ih .ih-white {background:#fff;}
+    .ih h1,.ih h2,.ih h3 {line-height:1.2;letter-spacing:-.025em;}
+    .ih h1 {font-size:clamp(2.2rem,4.1vw,3.65rem);margin:.35em 0;}
+    .ih h2 {font-size:clamp(1.75rem,3vw,2.45rem);color:var(--ih-ink);margin:.35em 0 .65em;max-width:28ch;}
+    .ih h3 {font-size:1.2rem;color:var(--ih-ink);margin:0 0 .5em;}
+    .ih p {margin:0 0 1em;}
+    .ih p:last-child {margin-bottom:0;}
+    .ih .ih-kicker {font-size:.76rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--ih-teal);margin:0 0 8px;}
+    .ih .ih-intro {font-size:1.06rem;color:var(--ih-muted);max-width:85ch;margin-bottom:26px;}
+    .ih .ih-hero {background:linear-gradient(120deg,#142d40,#21495e);color:#f7fafc;padding:clamp(48px,7vw,94px) 0;}
+    .ih .ih-hero h1,.ih .ih-hero h2,.ih .ih-hero h3 {color:#fff;}
+    .ih .ih-hero .ih-kicker {color:#dfc49b;}
+    .ih .ih-hero .ih-tagline {font-size:clamp(1.45rem,2.6vw,2.05rem);font-weight:700;color:#f0d6ad;margin:0 0 14px;line-height:1.25;}
+    .ih .ih-hero .ih-lead {font-size:1.12rem;color:#e1ebf0;max-width:65ch;}
+    .ih .ih-hero-grid {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(26px,5vw,65px);align-items:center;}
+    .ih .ih-buttons {display:flex;flex-wrap:wrap;gap:12px;margin-top:25px;}
+    .ih .ih-button {display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;padding:12px 19px;border-radius:7px;line-height:1.4;border:1px solid transparent;transition:background .15s,color .15s;}
+    .ih .ih-button-primary {background:var(--ih-navy);color:#fff;}
+    .ih .ih-button-primary:hover {background:#28566d;}
+    .ih .ih-button-outline {border-color:#91a5b0;color:var(--ih-navy);background:transparent;}
+    .ih .ih-button-outline:hover {background:#e7eff2;}
+    .ih .ih-hero .ih-button-primary,.ih .ih-cta .ih-button-primary {background:#fff;color:#17394d;}
+    .ih .ih-hero .ih-button-primary:hover,.ih .ih-cta .ih-button-primary:hover {background:#e1edf1;}
+    .ih .ih-hero .ih-button-outline {color:#fff;border-color:#a7becb;}
+    .ih .ih-hero .ih-button-outline:hover {background:#ffffff16;}
+    .ih a:focus-visible {outline:3px solid #b48a4d;outline-offset:4px;}
+    .ih .ih-engine {border:1px solid #ffffff35;background:#ffffff0d;border-radius:15px;padding:24px;}
+    .ih .ih-engine-top {display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+    .ih .ih-engine-node {padding:14px 10px;border:1px solid #ffffff35;border-radius:8px;text-align:center;background:#ffffff0c;}
+    .ih .ih-engine-node strong {display:block;font-size:1rem;color:#fff;line-height:1.3;}
+    .ih .ih-engine-node span {font-size:.83rem;color:#d4e3eb;}
+    .ih .ih-arrow {display:block;text-align:center;color:#dfc49b;font-size:1.45rem;line-height:1.6;}
+    .ih .ih-engine-core {border:1px solid #e0c49b;background:#dfc49b;color:#18354a;text-align:center;border-radius:8px;padding:18px 12px;}
+    .ih .ih-engine-core strong {display:block;font-size:1.3rem;line-height:1.3;}
+    .ih .ih-engine-core span {display:block;font-size:.88rem;margin-top:5px;}
+    .ih .ih-engine-outcome {text-align:center;padding:12px;font-weight:700;border:1px solid #ffffff35;border-radius:8px;color:#fff;}
+    .ih .ih-grid {display:grid;gap:18px;}
+    .ih .ih-two {grid-template-columns:repeat(2,minmax(0,1fr));}
+    .ih .ih-three {grid-template-columns:repeat(3,minmax(0,1fr));}
+    .ih .ih-four {grid-template-columns:repeat(4,minmax(0,1fr));}
+    .ih .ih-card {background:#fff;border:1px solid var(--ih-line);border-radius:10px;padding:23px;min-width:0;}
+    .ih .ih-card p {color:var(--ih-muted);font-size:.96rem;}
+    .ih .ih-card .ih-card-label {color:var(--ih-teal);font-weight:700;font-size:.79rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px;}
+    .ih .ih-card-feature {border-top:4px solid var(--ih-teal);}
+    .ih .ih-card-link {color:var(--ih-teal);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-block;margin-top:10px;}
+    .ih .ih-dimensions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:25px 0;}
+    .ih .ih-dimensions li {display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--ih-line);border-radius:8px;padding:14px 16px;font-size:.98rem;font-weight:650;color:var(--ih-ink);min-height:64px;}
+    .ih .ih-num {font-size:.82rem;letter-spacing:.03em;color:var(--ih-teal);font-weight:750;flex:none;}
+    .ih .ih-note {font-size:.87rem;color:var(--ih-muted);}
+    .ih .ih-rule {border-left:4px solid var(--ih-gold);padding:4px 0 4px 19px;margin:22px 0;color:var(--ih-ink);font-size:1.18rem;font-weight:700;}
+    .ih .ih-step {border-top:3px solid var(--ih-teal);padding-top:18px;}
+    .ih .ih-step .ih-num {font-size:1rem;display:block;margin-bottom:9px;}
+    .ih .ih-list {padding:0;list-style:none;margin:15px 0;}
+    .ih .ih-list li {position:relative;padding:8px 0 8px 26px;color:var(--ih-ink);}
+    .ih .ih-list li::before {content:'✓';position:absolute;left:0;color:var(--ih-teal);font-weight:bold;}
+    .ih .ih-chart {margin:0;background:#fff;border:1px solid var(--ih-line);border-radius:12px;padding:24px;}
+    .ih .ih-chart legend,.ih .ih-chart figcaption {font-size:.83rem;color:var(--ih-muted);}
+    .ih .ih-chart-row {margin:15px 0;}
+    .ih .ih-chart-label {font-size:.88rem;font-weight:650;color:var(--ih-ink);display:block;margin-bottom:6px;}
+    .ih .ih-barline {display:grid;grid-template-columns:1fr 36px;gap:8px;align-items:center;margin:4px 0;font-size:.78rem;color:var(--ih-muted);}
+    .ih .ih-track {background:#eef2f3;border-radius:3px;height:11px;overflow:hidden;}
+    .ih .ih-bar {display:block;height:100%;border-radius:3px;background:#91a8b8;}
+    .ih .ih-bar.ih-follow {background:var(--ih-teal);}
+    .ih .ih-legend {display:flex;gap:15px;flex-wrap:wrap;font-size:.82rem;color:var(--ih-muted);margin:10px 0 14px;}
+    .ih .ih-swatch {display:inline-block;width:11px;height:11px;margin-right:5px;border-radius:2px;background:#91a8b8;}
+    .ih .ih-swatch.follow {background:var(--ih-teal);}
+    .ih .ih-references {font-size:.88rem;color:var(--ih-muted);margin-top:25px;border-top:1px solid var(--ih-line);padding-top:16px;}
+    .ih .ih-references a {color:var(--ih-teal);}
+    .ih .ih-cta {background:var(--ih-navy);color:#e1ebf0;text-align:center;padding:clamp(42px,6vw,72px) 0;}
+    .ih .ih-cta h2 {color:#fff;max-width:none;margin-inline:auto;}
+    .ih .ih-cta p {max-width:72ch;margin-inline:auto;}
+    .ih .ih-cta .ih-buttons {justify-content:center;}
+    .ih .ih-footer-note {font-size:.8rem;opacity:.86;margin-top:16px;}
+    @media(max-width:850px){.ih .ih-hero-grid,.ih .ih-two {grid-template-columns:1fr;}.ih .ih-four,.ih .ih-three,.ih .ih-dimensions {grid-template-columns:repeat(2,minmax(0,1fr));}}
+    @media(max-width:520px){.ih .container {width:calc(100% - 32px);}.ih .ih-four,.ih .ih-three,.ih .ih-dimensions {grid-template-columns:1fr;}.ih .ih-card,.ih .ih-chart {padding:18px;}.ih .ih-buttons .ih-button {width:100%;}.ih .ih-engine {padding:15px;}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Designing the Future University</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="book.html">The Book</a><a href="hebmic.html">HEBMIC</a><a href="digital-library.html">Digital Library</a><a href="hebmic-ai.html">HEBMIC AI</a><a class="active" aria-current="page" href="institutional-health.html">Institutional Health</a><a href="about.html">About</a><a href="services.html">Services &amp; Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="ih">
+  <section class="ih-hero">
+    <div class="container ih-hero-grid">
+      <div>
+        <p class="ih-kicker">Organizational Development • Assessment • Institutional Transformation</p>
+        <h1>Institutional Health &amp; Change Readiness</h1>
+        <p class="ih-tagline">Activate your engine of change.</p>
+        <p class="ih-lead"><strong>Understand your faculty. Diagnose your institutional culture. Build your capacity for transformation.</strong></p>
+        <p class="ih-lead">A research-informed approach to faculty satisfaction measurement, organizational diagnostics, shared governance, and change readiness, designed for the distinctive needs of higher education.</p>
+        <div class="ih-buttons"><a class="ih-button ih-button-primary" href="#contact">Request a Consultation</a><a class="ih-button ih-button-outline" href="#assessments">Explore the Assessments</a></div>
+      </div>
+      <div class="ih-engine" aria-label="Conceptual relationship between HEBMIC, institutional health, shared governance and institutional transformation">
+        <div class="ih-engine-top">
+          <div class="ih-engine-node"><strong>HEBMIC</strong><span>Design the change</span></div>
+          <div class="ih-engine-node"><strong>Institutional Health</strong><span>Enable the change</span></div>
+        </div>
+        <span class="ih-arrow" aria-hidden="true">↓</span>
+        <div class="ih-engine-core"><strong>Shared Governance</strong><span>The Engine of Change</span><span>Trust • Participation • Collective Ownership</span></div>
+        <span class="ih-arrow" aria-hidden="true">↓</span>
+        <div class="ih-engine-outcome">Sustainable Institutional Transformation</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ih-section ih-white" id="why-it-matters">
+    <div class="container">
+      <p class="ih-kicker">The human side of institutional transformation</p>
+      <h2>The future of the university begins with the people who make its mission possible.</h2>
+      <div class="ih-grid ih-two">
+        <div><p>Universities invest considerable resources in measuring student satisfaction, enrollment performance, financial sustainability, and institutional effectiveness. Yet one of their most important strategic assets—the faculty experience—can remain insufficiently understood.</p><p>Faculty satisfaction is not simply a human resources concern. It is a strategic institutional concern with implications for academic quality, retention, organizational culture, institutional trust, and the capacity for innovation.</p></div>
+        <div><p>Universities can develop sophisticated strategic plans, redesign their business models, and invest in technological innovation. Translating those ambitions into sustainable change requires understanding the organization that must carry them forward.</p><p>Institutional Health brings together organizational development, institutional research, business analytics, and change management to help leaders address the human and organizational dimensions of transformation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ih-section ih-soft" id="engine-of-change">
+    <div class="container">
+      <p class="ih-kicker">Shared Governance • The Engine of Change</p>
+      <h2>Shared governance is not a barrier. It is the engine.</h2>
+      <p class="ih-intro">This central proposition of <em>Designing the Future University</em> reframes shared governance as a means of mobilizing collective intelligence, building legitimacy, aligning institutional priorities, and fostering shared ownership of change.</p>
+      <div class="ih-grid ih-three">
+        <article class="ih-card"><h3>Understand the people</h3><p>Listen systematically to faculty and other stakeholders to uncover concerns, strengths, expectations, and opportunities for meaningful participation.</p></article>
+        <article class="ih-card"><h3>Understand the organization</h3><p>Examine how culture, leadership, policies, structures, and organizational practices may enable or constrain change.</p></article>
+        <article class="ih-card"><h3>Build collective capacity</h3><p>Use evidence to support candid dialogue, strengthen institutional trust, and develop shared priorities consistent with established governance responsibilities.</p></article>
+      </div>
+      <p class="ih-rule">Activating the engine begins with understanding the people and the institutional culture that drive it.</p>
+      <a class="ih-card-link" href="hebmic.html">Explore shared governance within the HEBMIC framework →</a>
+    </div>
+  </section>
+
+  <section class="ih-section ih-white" id="assessments">
+    <div class="container">
+      <p class="ih-kicker">Assessment &amp; Advisory Services</p>
+      <h2>From organizational understanding to institutional transformation</h2>
+      <p class="ih-intro">Engagements can be scoped to the needs of individual colleges and universities, from faculty satisfaction measurement to a broader organizational development initiative.</p>
+      <div class="ih-grid ih-two">
+        <article class="ih-card ih-card-feature"><p class="ih-card-label">Flagship assessment</p><h3>Faculty Satisfaction Assessment</h3><p><strong>Understand your faculty.</strong> Examine eleven interconnected dimensions of the faculty experience to identify strengths, concerns, and priorities for institutional improvement.</p><a class="ih-card-link" href="#faculty-satisfaction">Explore the assessment →</a></article>
+        <article class="ih-card"><p class="ih-card-label">Customized engagement</p><h3>Organizational Culture &amp; Health Assessment</h3><p><strong>Understand your organization.</strong> Examine the interplay of institutional culture, leadership, systems, structures, management practices, and work climate through a tailored organizational diagnostic.</p><a class="ih-card-link" href="#change-readiness">Explore the diagnostic approach →</a></article>
+        <article class="ih-card"><p class="ih-card-label">Customized engagement</p><h3>Institutional Change Readiness Assessment</h3><p><strong>Understand your capacity for change.</strong> Evaluate the conditions, collective commitment, capabilities, resources, and potential barriers associated with a defined transformation initiative.</p><a class="ih-card-link" href="#change-readiness">Explore change readiness →</a></article>
+        <article class="ih-card"><p class="ih-card-label">Advisory &amp; facilitation</p><h3>Shared Governance &amp; Organizational Development</h3><p><strong>Activate your engine of change.</strong> Develop opportunities for faculty and leadership dialogue, strategic alignment, collaborative decision-making, and institutional improvement through tailored workshops and advisory support.</p><a class="ih-card-link" href="#contact">Discuss an engagement →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ih-section ih-soft" id="faculty-satisfaction">
+    <div class="container">
+      <p class="ih-kicker">Flagship Assessment</p>
+      <h2>Faculty Satisfaction &amp; Institutional Health Assessment</h2>
+      <p class="ih-intro"><strong>Understand your faculty. Strengthen your institution.</strong> A multidimensional assessment approach designed to translate faculty perceptions into meaningful organizational insights and an evidence-informed basis for institutional improvement.</p>
+      <h3>Eleven dimensions of the faculty experience</h3>
+      <ol class="ih-dimensions">
+        <li><span class="ih-num" aria-hidden="true">01</span>Work Assignment</li><li><span class="ih-num" aria-hidden="true">02</span>Sense of Belonging</li><li><span class="ih-num" aria-hidden="true">03</span>Salary &amp; Benefits</li><li><span class="ih-num" aria-hidden="true">04</span>Career Progression</li><li><span class="ih-num" aria-hidden="true">05</span>Faculty Appreciation</li><li><span class="ih-num" aria-hidden="true">06</span>Work–Life Balance</li><li><span class="ih-num" aria-hidden="true">07</span>Faculty Morale</li><li><span class="ih-num" aria-hidden="true">08</span>Shared Governance</li><li><span class="ih-num" aria-hidden="true">09</span>Alignment with Core Values</li><li><span class="ih-num" aria-hidden="true">10</span>Work Culture &amp; Well-Being</li><li><span class="ih-num" aria-hidden="true">11</span>Leadership Vision &amp; Efforts</li>
+      </ol>
+      <p class="ih-note">Confidential measurement · Institutional diagnostics · Actionable insights · Continuous improvement</p>
+      <div class="ih-buttons"><a class="ih-button ih-button-primary" href="#contact">Request an Assessment Proposal</a><a class="ih-button ih-button-outline" href="#methodology">Explore the Methodology</a></div>
+    </div>
+  </section>
+
+  <section class="ih-section ih-white" id="change-readiness">
+    <div class="container">
+      <p class="ih-kicker">Organizational Diagnostics &amp; Change Readiness</p>
+      <h2>Is your institution ready for the change it seeks?</h2>
+      <p class="ih-intro">Readiness for change involves more than willingness to change. It also involves the collective confidence, capabilities, resources, and organizational conditions required to implement a particular initiative.</p>
+      <div class="ih-grid ih-two">
+        <article class="ih-card"><p class="ih-card-label">Organizational diagnosis</p><h3>The Burke–Litwin causal model</h3><p>Drawing on the Burke–Litwin model of organizational performance and change, a tailored diagnostic can examine the relationships among external pressures, mission and strategy, leadership, organizational culture, structures, systems, work climate, motivation, and performance.</p><p>The framework provides a basis for investigating potential drivers of organizational challenges rather than treating symptoms in isolation. Survey results alone do not establish causal relationships.</p></article>
+        <article class="ih-card"><p class="ih-card-label">Change readiness</p><h3>Commitment and capability</h3><p>Informed by organizational readiness theory, a change-specific assessment can examine whether stakeholders are collectively committed to implementing a proposed change and confident in their ability to do so.</p><p>Potential focus areas include strategic clarity, perceived value of the change, leadership alignment, stakeholder engagement, available resources, implementation capability, and anticipated barriers.</p></article>
+      </div>
+      <p class="ih-note" style="margin-top:18px">These approaches are adapted to the institution and the proposed change.</p>
+      <div class="ih-references"><strong>Selected conceptual foundations</strong><p>Burke, W. W., &amp; Litwin, G. H. (1992). A causal model of organizational performance and change. <em>Journal of Management, 18</em>(3), 523–545. <a href="https://doi.org/10.1177/014920639201800306">DOI</a><br>Weiner, B. J. (2009). A theory of organizational readiness for change. <em>Implementation Science, 4</em>, 67. <a href="https://doi.org/10.1186/1748-5908-4-67">DOI</a></p></div>
+    </div>
+  </section>
+
+  <section class="ih-section ih-soft" id="methodology">
+    <div class="container">
+      <p class="ih-kicker">Our Approach</p>
+      <h2>Moving beyond the conventional satisfaction survey</h2>
+      <p class="ih-intro">An engagement combines measurement, organizational diagnosis, and constructive dialogue. Its purpose is not simply to report perceptions, but to establish an informed basis for action.</p>
+      <div class="ih-grid ih-four">
+        <article class="ih-step"><span class="ih-num">01</span><h3>Measure</h3><p>Agree on assessment scope, confidentiality protections, and relevant questions. Collect faculty or stakeholder feedback systematically.</p></article>
+        <article class="ih-step"><span class="ih-num">02</span><h3>Diagnose</h3><p>Analyze patterns, variations, qualitative themes, and potential organizational vulnerabilities, with appropriate attention to response coverage and limitations.</p></article>
+        <article class="ih-step"><span class="ih-num">03</span><h3>Align</h3><p>Facilitate evidence-informed dialogue among faculty and institutional leaders to clarify priorities and opportunities for collaborative action.</p></article>
+        <article class="ih-step"><span class="ih-num">04</span><h3>Transform</h3><p>Develop actionable recommendations, agree on improvement priorities, and consider follow-up measurement to monitor progress over time.</p></article>
+      </div>
+      <div class="ih-card" style="margin-top:26px;"><h3>Confidentiality and responsible interpretation</h3><p>Engagement protocols are agreed before data collection, including access to responses, reporting thresholds, retention, and permitted use. Results are reported in aggregate, with small groups suppressed or combined where necessary to reduce identification risk. Findings distinguish respondent perceptions from established facts and acknowledge nonresponse, comparability, and other analytical limitations.</p></div>
+    </div>
+  </section>
+
+  <section class="ih-section ih-white" id="deliverables">
+    <div class="container">
+      <p class="ih-kicker">What Institutions Receive</p>
+      <h2>From data to institutional decisions</h2>
+      <div class="ih-grid ih-two">
+        <div><p class="ih-intro">Depending on the agreed scope, an assessment engagement may include:</p>
+          <ul class="ih-list"><li>Confidential faculty or stakeholder survey administration</li><li>Comprehensive institutional assessment report</li><li>Executive-level findings and visual analytics</li><li>College and faculty-group comparisons, where confidentiality permits</li><li>Qualitative analysis of open-ended feedback</li><li>Strategic recommendations and priorities for action</li><li>Optional leadership presentations, workshops, and follow-up assessments</li></ul>
+        </div>
+        <figure class="ih-chart" aria-label="Example chart comparing baseline and follow-up favorable response percentages using fictional data">
+          <p class="ih-kicker">Illustrative assessment output</p><h3>Faculty experience over time</h3>
+          <div class="ih-legend"><span><i class="ih-swatch" aria-hidden="true"></i>Baseline</span><span><i class="ih-swatch follow" aria-hidden="true"></i>Follow-up</span></div>
+          <div class="ih-chart-row"><span class="ih-chart-label">Sense of Belonging</span><div class="ih-barline" aria-label="Baseline 52 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar" style="width:52%"></span></div><span>52%</span></div><div class="ih-barline" aria-label="Follow-up 65 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar ih-follow" style="width:65%"></span></div><span>65%</span></div></div>
+          <div class="ih-chart-row"><span class="ih-chart-label">Career Progression</span><div class="ih-barline" aria-label="Baseline 38 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar" style="width:38%"></span></div><span>38%</span></div><div class="ih-barline" aria-label="Follow-up 54 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar ih-follow" style="width:54%"></span></div><span>54%</span></div></div>
+          <div class="ih-chart-row"><span class="ih-chart-label">Shared Governance</span><div class="ih-barline" aria-label="Baseline 41 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar" style="width:41%"></span></div><span>41%</span></div><div class="ih-barline" aria-label="Follow-up 58 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar ih-follow" style="width:58%"></span></div><span>58%</span></div></div>
+          <div class="ih-chart-row"><span class="ih-chart-label">Faculty Morale</span><div class="ih-barline" aria-label="Baseline 32 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar" style="width:32%"></span></div><span>32%</span></div><div class="ih-barline" aria-label="Follow-up 43 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar ih-follow" style="width:43%"></span></div><span>43%</span></div></div>
+          <div class="ih-chart-row"><span class="ih-chart-label">Work–Life Balance</span><div class="ih-barline" aria-label="Baseline 47 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar" style="width:47%"></span></div><span>47%</span></div><div class="ih-barline" aria-label="Follow-up 45 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar ih-follow" style="width:45%"></span></div><span>45%</span></div></div>
+          <figcaption>Illustrative synthetic data showing favorable response percentages on a 0–100% scale. Not results from any actual institution or evidence of service effectiveness.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="ih-section ih-soft" id="intellectual-foundation">
+    <div class="container">
+      <p class="ih-kicker">The Intellectual Foundation</p>
+      <h2>Grounded in scholarship. Informed by leadership. Focused on transformation.</h2>
+      <div class="ih-grid ih-two">
+        <div><p>Developed by Dr. Ghazwan Hassna, Associate Professor of Information Systems (Business Analytics), former elected Chair of the University Faculty Senate and Assembly (2022–2026), and creator of the Higher Education Business Model Innovation Compass (HEBMIC).</p><p>His academic background includes graduate-level study in organizational change and development, complemented by professional experience in organizational transformation, business analytics, faculty satisfaction measurement, shared governance, and higher education business model innovation.</p><a class="ih-card-link" href="about.html">About Dr. Ghazwan Hassna →</a></div>
+        <article class="ih-card"><h3>Connecting institutional health with HEBMIC</h3><p>HEBMIC offers a structured methodology for diagnosing institutional pressures, mapping the current business model, designing credible pathways, establishing governance legitimacy, and implementing innovation with discipline.</p><p>Institutional Health complements that methodology by examining the organizational and human conditions that support sustainable change, from initial diagnosis to implementation and learning.</p><a class="ih-card-link" href="hebmic.html">Explore HEBMIC →</a> <br><a class="ih-card-link" href="book.html">Explore the Book →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ih-cta" id="contact">
+    <div class="container">
+      <p class="ih-kicker" style="color:#dfc49b">Institutional Engagements</p>
+      <h2>Build a healthier institution. Activate its capacity for change.</h2>
+      <p>For presidents, provosts, deans, faculty governance leaders, and institutional strategy teams seeking to understand their organization and prepare it for the future.</p>
+      <p>Contact us to discuss your institution’s needs, assessment scope, deliverables, and a customized proposal.</p>
+      <div class="ih-buttons"><a class="ih-button ih-button-primary" href="mailto:consulting@hebmic.org?subject=Institutional%20Health%20Consultation">Request a Consultation</a><a class="ih-button ih-button-outline" href="mailto:consulting@hebmic.org?subject=Faculty%20Satisfaction%20Assessment%20Inquiry">Request an Assessment Proposal</a></div>
+      <p class="ih-footer-note">An initiative of Designing the Future University. Institutional engagements are independent and do not imply sponsorship or endorsement by any university.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container"><p>© 2026 Dr. Ghazwan Hassna. For inquiries, contact <a href="mailto:contact@hebmic.org">contact@hebmic.org</a>.</p></div></footer>
+</body>
+</html>
