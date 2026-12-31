@@ -15,6 +15,32 @@
 
     gtag('config', 'G-FE141B1GD9');
   </script>
+  <style>
+    /* HEBMIC Methodology section (About page only) */
+    .hm-card{padding:36px}
+    .hm-top{display:grid;grid-template-columns:210px minmax(0,1fr);gap:36px;align-items:center}
+    .hm-top .section-intro{margin-bottom:16px}
+    .hm-belief{margin:0;padding-left:16px;border-left:3px solid var(--gold);color:var(--navy);font-weight:600;max-width:720px}
+    .hm-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;list-style:none;margin:32px 0 0;padding:0}
+    .hm-steps li{position:relative;background:var(--surface-alt);border:1px solid var(--line);border-radius:16px;padding:16px}
+    .hm-steps li:not(:last-child)::after{content:"";position:absolute;top:33px;right:-14px;width:8px;height:8px;border:solid var(--gold);border-width:2px 2px 0 0;transform:rotate(45deg)}
+    .hm-head{display:flex;align-items:center;gap:11px;min-height:44px;margin-bottom:10px}
+    .hm-icon{flex:none;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--gold-soft);color:var(--navy)}
+    .hm-icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .hm-num{display:block;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8b6a12;line-height:1.3}
+    .hm-steps h3{margin:0;font-size:1rem;line-height:1.22;color:var(--navy)}
+    .hm-steps p{margin:0;font-size:.9rem;line-height:1.5;color:var(--muted)}
+    .hm-governance{display:flex;justify-content:center;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:14px;padding:13px 18px;border-radius:14px;background:var(--navy);color:#dfe5ee;font-size:.94rem;text-align:center}
+    .hm-governance strong{color:#fff;font-family:'Playfair Display',Georgia,serif;font-size:1.08rem}
+    .hm-protect{display:flex;justify-content:space-between;align-items:center;gap:32px;margin-top:28px;padding-top:26px;border-top:1px solid var(--line)}
+    .hm-protect h3{margin:0 0 6px;font-family:'Playfair Display',Georgia,serif;font-size:1.25rem;color:var(--navy)}
+    .hm-protect p{margin:0 0 14px;max-width:700px;color:var(--muted);font-size:.96rem}
+    .hm-protect ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+    .hm-protect li{padding:6px 13px;border:1px solid #e3d8b4;border-radius:999px;background:#fdfbf4;color:var(--navy);font-size:.88rem;font-weight:600}
+    .hm-protect .btn{flex:none}
+    @media(max-width:980px){.hm-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hm-steps li:last-child{grid-column:1/-1}.hm-steps li:not(:last-child)::after{display:none}.hm-protect{flex-direction:column;align-items:flex-start;gap:20px}}
+    @media(max-width:720px){.hm-card{padding:22px 18px}.hm-top{grid-template-columns:minmax(0,1fr);gap:22px}.hm-steps{grid-template-columns:minmax(0,1fr)}.hm-head{min-height:0}.hm-governance{gap:2px 10px}.hm-protect .btn{width:100%}}
+  </style>
 </head>
 
 <body>
@@ -176,60 +202,52 @@
       </div>
     </section>
 
-    <section class="section white">
+    <section class="section white" id="hebmic-methodology">
       <div class="container">
-        <div class="framework-card">
-          <div class="framework-top">
+        <div class="framework-card hm-card">
+          <div class="hm-top">
             <div class="framework-logo-left">
               <img src="hebmic-logo.png" alt="HEBMIC logo">
             </div>
-
             <div>
               <div class="eyebrow">The HEBMIC Methodology</div>
               <h2 class="section-title">A practical framework for institutional responsibility</h2>
-
-              <p class="section-intro">HEBMIC is not presented as a universal solution, a consulting slogan, or a promise of easy transformation. It is a structured methodology for helping leaders ask better questions, clarify tradeoffs, diagnose institutional realities, and design more coherent paths forward.</p>
-
-              <p>Dr. Hassna’s work is grounded in a simple belief: higher education needs strategic renewal, but that renewal must be intellectually honest, institutionally legitimate, and mission-conscious.</p>
-
-              <p>The goal is not to make universities less human or more corporate. The goal is to help them understand their business models clearly enough to protect what matters most: students, learning, scholarship, faculty and staff, institutional integrity, and public trust.</p>
-
-              <div class="button-row framework-cta">
-                <a class="btn btn-secondary" href="hebmic.html">Explore the Framework</a>
-              </div>
+              <p class="section-intro">HEBMIC is not a universal solution or a promise of easy transformation. It is a structured methodology for asking better questions, clarifying tradeoffs, and designing more coherent paths forward.</p>
+              <p class="hm-belief">Higher education needs strategic renewal, but that renewal must be intellectually honest, institutionally legitimate, and mission-conscious.</p>
             </div>
           </div>
 
-          <div class="steps">
-            <div class="step">
-              <div class="step-num">1</div>
-              <h3>Diagnose</h3>
-              <p>Clarify pressures, risks, constraints, and strategic opportunities.</p>
-            </div>
+          <ol class="hm-steps">
+            <li>
+              <div class="hm-head"><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.700 15.700L21 21M6.800 10.800h1.900l1.300-2.600 1.700 4.600 1.200-2h1.300"/></svg></span><div><span class="hm-num">Stage 1</span><h3>Diagnose</h3></div></div>
+              <p>Clarify pressures, risks, and strategic opportunities.</p>
+            </li>
+            <li>
+              <div class="hm-head"><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.500 6l5.500-2.500 6 2.500 5.500-2.500v14.500L15 20.500l-6-2.500-5.500 2.500zM9 3.500V18M15 6v14.500"/></svg></span><div><span class="hm-num">Stage 2</span><h3>Map</h3></div></div>
+              <p>Make the current business model visible and legible.</p>
+            </li>
+            <li>
+              <div class="hm-head"><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1-4.500L16.500 4l3.500 3.500L8.500 19zM14 6.500l3.500 3.500"/></svg></span><div><span class="hm-num">Stage 3</span><h3>Design</h3></div></div>
+              <p>Develop mission-aligned innovation pathways.</p>
+            </li>
+            <li>
+              <div class="hm-head"><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.500" cy="18.500" r="2"/><path d="M7.500 18.500h7a3.500 3.500 0 0 0 0-7h-5a3.500 3.500 0 0 1 0-7H14"/><path d="M15.500 4.500l1.700 1.700 3.300-3.400"/></svg></span><div><span class="hm-num">Stage 4</span><h3>Roadmap &amp; Approval</h3></div></div>
+              <p>Sequence the work and secure legitimacy.</p>
+            </li>
+            <li>
+              <div class="hm-head"><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8.500M15.500 6.500H21V12"/></svg></span><div><span class="hm-num">Stage 5</span><h3>Implement &amp; Scale</h3></div></div>
+              <p>Pilot, evaluate, then scale or responsibly sunset.</p>
+            </li>
+          </ol>
+          <div class="hm-governance"><strong>Shared Governance</strong><span>The engine across all five stages</span></div>
 
-            <div class="step">
-              <div class="step-num">2</div>
-              <h3>Map</h3>
-              <p>Make the current institutional business model visible and legible.</p>
+          <div class="hm-protect">
+            <div>
+              <h3>Protecting what matters most</h3>
+              <p>The goal is not to make universities less human or more corporate. It is to help them understand their business models clearly enough to protect:</p>
+              <ul><li>Students</li><li>Learning</li><li>Scholarship</li><li>Faculty and staff</li><li>Institutional integrity</li><li>Public trust</li></ul>
             </div>
-
-            <div class="step">
-              <div class="step-num">3</div>
-              <h3>Design</h3>
-              <p>Develop mission-aligned innovation pathways and strategic options.</p>
-            </div>
-
-            <div class="step">
-              <div class="step-num">4</div>
-              <h3>Roadmap &amp; Approval</h3>
-              <p>Sequence the work and secure legitimacy through shared governance, transparency, and disciplined choice-making.</p>
-            </div>
-
-            <div class="step">
-              <div class="step-num">5</div>
-              <h3>Implement &amp; Scale</h3>
-              <p>Move from aspiration to pilots, evaluation, learning, scaling, or responsible sunset decisions.</p>
-            </div>
+            <a class="btn btn-primary" href="hebmic.html">Explore the Framework</a>
           </div>
         </div>
       </div>
