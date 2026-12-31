@@ -67,7 +67,6 @@
     .ih .ih-card .ih-card-label {color:var(--ih-teal);font-weight:700;font-size:.79rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px;}
     .ih .ih-card-feature {border-top:4px solid var(--ih-teal);}
     .ih .ih-card-link {color:var(--ih-teal);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-block;margin-top:10px;}
-    .ih #why-it-matters .ih-rule {margin:0;max-width:62ch;}
     .ih .ih-receive {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;align-items:stretch;}
     .ih .ih-tiles {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0;}
     .ih .ih-tiles li {display:flex;gap:14px;align-items:center;background:var(--ih-soft);border:1px solid var(--ih-line);border-radius:16px;padding:13px 16px;}
@@ -99,15 +98,15 @@
     .ih .ih-icon svg {width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
     .ih .ih-dimensions .ih-icon {width:40px;height:40px;border-radius:11px;}
     .ih .ih-dimensions .ih-icon svg {width:23px;height:23px;}
-    main.ih > section.ih-feature {background:linear-gradient(120deg,var(--navy),var(--navy-2)) !important;color:#e1ebf0;}
-    .ih .ih-watch {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-areas:"video head" "video body";column-gap:clamp(24px,3.4vw,42px);}
+    .ih .ih-watch {display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);grid-template-areas:"video head" "video body";column-gap:clamp(24px,3.4vw,42px);}
+    .ih .ih-watch h2 {font-size:clamp(1.6rem,2.4vw,2rem);}
+    .ih .ih-watch-body {color:var(--ih-muted);font-size:.98rem;line-height:1.6;}
+    .ih .ih-activate {color:var(--ih-ink);font-weight:600;}
+    .ih .ih-watch-title {border-left:3px solid var(--ih-gold);padding-left:14px;color:var(--ih-ink);font-weight:600;font-size:.88rem;line-height:1.4;}
+    .ih .ih-watch-title span {display:block;font-weight:500;font-size:.76rem;color:var(--ih-muted);}
     .ih .ih-watch-head {grid-area:head;align-self:end;}
     .ih .ih-watch-video {grid-area:video;align-self:center;}
     .ih .ih-watch-body {grid-area:body;align-self:start;}
-    .ih .ih-watch .video-shell {border-color:#ffffff35;}
-    .ih .ih-watch h2 {color:#fff;font-size:clamp(1.55rem,2.3vw,1.95rem);}
-    .ih .ih-watch .ih-kicker,.ih .ih-watch .ih-card-link {color:#dfc49b;}
-    .ih .ih-watch-title {border-left:3px solid #dfc49b;padding-left:14px;color:#fff;font-weight:600;font-size:.96rem;line-height:1.45;}
     .ih .ih-num {font-size:.82rem;letter-spacing:.03em;color:var(--ih-teal);font-weight:700;flex:none;}
     .ih .ih-note {font-size:.87rem;color:var(--ih-muted);}
     .ih .ih-rule {border-left:4px solid var(--ih-gold);padding:4px 0 4px 19px;margin:22px 0;color:var(--ih-ink);font-size:1.18rem;font-weight:700;}
@@ -170,12 +169,19 @@
     </div>
   </section>
 
-  <section class="ih-section ih-white" id="why-it-matters">
-    <div class="container">
-      <p class="ih-kicker">Why It Matters</p>
-      <h2>Even the best strategy stalls when faculty don’t see themselves in it.</h2>
-      <p class="ih-intro">Every major change at a university depends on the people who teach, conduct research, and govern. What looks like resistance is often a sign that concerns went unheard until the decision had already been made.</p>
-      <p class="ih-rule">Institutional Health gives leaders the evidence to listen early, respond credibly, and earn the support that lasting change depends on.</p>
+  <section class="ih-section ih-white ih-feature" id="engine-of-change">
+    <div class="container ih-watch">
+      <div class="ih-watch-head">
+        <p class="ih-kicker">Featured Conversation</p>
+        <h2>Shared governance is not a barrier. It is the engine.</h2>
+      </div>
+      <div class="ih-watch-video"><div class="video-shell"><iframe src="https://www.youtube.com/embed/MjIpxXNp2L0?start=711" title="Could the Engine Be Mistaken for a Brake: Rethinking Shared Governance as the Enabler of Change" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div>
+      <div class="ih-watch-body">
+        <p>Every university has an engine of change: its faculty, working through shared governance. When faculty are heard early, that engine builds legitimacy, aligns priorities, and carries change forward. When they are heard too late, even the best strategy can stall.</p>
+        <p class="ih-activate">Institutional Health helps leaders activate that engine.</p>
+        <p class="ih-watch-title"><span>In this conversation</span>Could the Engine Be Mistaken for a Brake? Rethinking Shared Governance as the Enabler of Change</p>
+        <a class="ih-card-link" href="hebmic.html">Shared governance in HEBMIC →</a>
+      </div>
     </div>
   </section>
 
@@ -200,21 +206,6 @@
         <li class="ih-dimensions-sum" aria-hidden="true"><span>One integrated view of the faculty experience</span></li>
       </ul>
       <div class="ih-buttons"><a class="ih-button ih-button-primary" href="#contact">Request an Assessment Proposal</a><a class="ih-button ih-button-outline" href="#methodology">Explore the Methodology</a></div>
-    </div>
-  </section>
-
-  <section class="ih-section ih-feature" id="engine-of-change">
-    <div class="container ih-watch">
-      <div class="ih-watch-head">
-        <p class="ih-kicker">Featured Conversation</p>
-        <h2>Shared governance is not a barrier. It is the engine.</h2>
-      </div>
-      <div class="ih-watch-video"><div class="video-shell"><iframe src="https://www.youtube.com/embed/MjIpxXNp2L0?start=711" title="Could the Engine Be Mistaken for a Brake: Rethinking Shared Governance as the Enabler of Change" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div>
-      <div class="ih-watch-body">
-        <p>This central proposition of <em>Designing the Future University</em> reframes shared governance as a means of building legitimacy, aligning priorities, and fostering shared ownership of change.</p>
-        <p class="ih-watch-title">Could the Engine Be Mistaken for a Brake? Rethinking Shared Governance as the Enabler of Change</p>
-        <a class="ih-card-link" href="hebmic.html">Shared governance in HEBMIC →</a>
-      </div>
     </div>
   </section>
 
