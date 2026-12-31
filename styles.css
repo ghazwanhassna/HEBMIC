@@ -608,3 +608,32 @@ main > section.hebmic-video-section{
 .hebmic-video-section .btn{
   width:auto !important;
 }
+
+/* Institutional Health integration — preserve all existing site rules above. */
+@media (min-width:901px){
+  .header-inner{gap:18px;}
+  .brand{flex:0 0 auto;max-width:240px;line-height:1.25;}
+  .nav{gap:8px 17px;justify-content:flex-end;}
+  .nav a{white-space:nowrap;font-size:.9rem;}
+}
+@media (max-width:900px){.nav{gap:10px 16px;}.nav a{white-space:nowrap;}}
+@media (max-width:720px){.nav{gap:8px 15px;}.nav a{font-size:.86rem;}}
+/* The existing alternating background rule must not override the new page's hero and CTA. */
+main.ih > section.ih-hero{background:linear-gradient(120deg,var(--navy),var(--navy-2)) !important;}
+main.ih > section.ih-cta{background:var(--navy) !important;}
+main.ih > section.ih-soft{background:var(--surface-alt) !important;}
+main.ih > section.ih-white{background:var(--surface) !important;}
+main.ih{--ih-navy:var(--navy);--ih-ink:var(--navy);--ih-muted:var(--muted);--ih-line:var(--line);--ih-soft:var(--surface-alt);}
+main.ih .container{width:100%;max-width:1160px;}
+main.ih h1,main.ih h2,main.ih h3{font-family:'Playfair Display',Georgia,serif;}
+main.ih .ih-card{border-radius:var(--radius);box-shadow:var(--shadow);}
+main.ih .ih-cta .ih-button-outline{color:#fff;border-color:#a7becb;}
+main.ih .ih-cta .ih-button-outline:hover{background:#ffffff16;}
+#institutional-health,#engine-of-change,#contact{scroll-margin-top:120px;}
+
+/* Final responsive audit: prevent author/AI cards from forcing mobile overflow. */
+#contact .grid-2 > .info-card{min-width:0;overflow-wrap:break-word;}
+#contact .ai-card-heading h2{min-width:0;overflow-wrap:normal;}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+@media (max-width:820px){#contact .grid-2{grid-template-columns:minmax(0,1fr);}}
+@media (max-width:720px){#contact .ai-card-heading{flex-wrap:wrap;}#contact .info-card .section-title{overflow-wrap:break-word;}#contact .contact-actions .btn{max-width:100%;}main section[id],main.ih section[id]{scroll-margin-top:180px;}}
