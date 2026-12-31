@@ -29,7 +29,7 @@
     .ih h3 {font-size:1.2rem;color:var(--ih-ink);margin:0 0 .5em;}
     .ih p {margin:0 0 1em;}
     .ih p:last-child {margin-bottom:0;}
-    .ih .ih-kicker {font-size:.76rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--ih-teal);margin:0 0 8px;}
+    .ih .ih-kicker {font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ih-teal);margin:0 0 8px;}
     .ih .ih-intro {font-size:1.06rem;color:var(--ih-muted);max-width:85ch;margin-bottom:26px;}
     .ih .ih-hero {background:linear-gradient(120deg,#142d40,#21495e);color:#f7fafc;padding:clamp(48px,7vw,94px) 0;}
     .ih .ih-hero h1,.ih .ih-hero h2,.ih .ih-hero h3 {color:#fff;}
@@ -67,29 +67,64 @@
     .ih .ih-card .ih-card-label {color:var(--ih-teal);font-weight:700;font-size:.79rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px;}
     .ih .ih-card-feature {border-top:4px solid var(--ih-teal);}
     .ih .ih-card-link {color:var(--ih-teal);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-block;margin-top:10px;}
-    .ih .ih-dimensions {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:22px 0 26px;}
-    .ih .ih-dimensions li {display:flex;flex-direction:column;gap:16px;background:#fff;border:1px solid var(--ih-line);border-radius:18px;padding:22px 20px;font-size:1rem;line-height:1.35;font-weight:650;color:var(--ih-ink);box-shadow:0 10px 24px rgba(15,23,42,.04);}
+    .ih #why-it-matters .ih-rule {margin:0;max-width:62ch;}
+    .ih .ih-receive {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;align-items:stretch;}
+    .ih .ih-tiles {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0;}
+    .ih .ih-tiles li {display:flex;gap:14px;align-items:center;background:var(--ih-soft);border:1px solid var(--ih-line);border-radius:16px;padding:13px 16px;}
+    .ih .ih-tiles .ih-icon {width:44px;height:44px;border-radius:12px;}
+    .ih .ih-tiles .ih-icon svg {width:25px;height:25px;}
+    .ih .ih-tiles h3 {margin:0 0 3px;font-size:1.05rem;}
+    .ih .ih-tiles p {font-size:.88rem;line-height:1.45;color:var(--ih-muted);}
+    .ih .ih-receive .ih-chart {padding:20px 24px;border-radius:16px;display:flex;flex-direction:column;}
+    .ih .ih-receive .ih-chart h3 {margin:0;}
+    .ih .ih-receive .ih-legend {margin:6px 0 4px;}
+    .ih .ih-receive .ih-swatch {border-radius:50%;}
+    .ih .ih-receive figcaption {margin-top:auto;padding-top:12px;font-size:.78rem;line-height:1.45;}
+    .ih .ih-shift {padding:8px 0;}
+    .ih .ih-shift-top {display:flex;justify-content:space-between;gap:10px;font-size:.88rem;color:var(--ih-muted);}
+    .ih .ih-shift-top strong {font-weight:600;color:var(--ih-ink);}
+    .ih .ih-shift-top b {font-weight:700;color:var(--ih-teal);margin-left:6px;}
+    .ih .ih-shift.down .ih-shift-top b {color:#a35b4b;}
+    .ih .ih-shift-line {position:relative;height:14px;margin-top:5px;background:linear-gradient(#e6ecef,#e6ecef) center/100% 4px no-repeat;}
+    .ih .ih-shift-line i {position:absolute;top:50%;}
+    .ih .ih-link {height:4px;margin-top:-2px;background:var(--ih-teal);}
+    .ih .down .ih-link {background:#a35b4b;}
+    .ih .ih-dot {width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#91a8b8;border:2px solid #fff;}
+    .ih .ih-dot.ih-now {background:var(--ih-teal);}
+    .ih .ih-dim-title {font-size:1.25rem;margin:0 0 16px;}
+    .ih .ih-dimensions {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0;}
+    .ih .ih-dimensions li {display:flex;align-items:center;gap:13px;min-height:72px;background:#fff;border:1px solid var(--ih-line);border-radius:16px;padding:14px 16px;font-size:.95rem;line-height:1.3;font-weight:600;letter-spacing:-.005em;color:var(--ih-ink);box-shadow:0 6px 16px rgba(15,23,42,.04);}
+    .ih .ih-dimensions .ih-dimensions-sum {background:var(--ih-navy);border-color:var(--ih-navy);color:#fff;font-family:'Playfair Display',Georgia,serif;font-size:1.08rem;letter-spacing:0;}
     .ih .ih-icon {width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:#e8f2f0;color:var(--ih-teal);flex:none;}
     .ih .ih-icon svg {width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
-    .ih .ih-dimensions .ih-dimensions-sum {background:var(--ih-navy);border-color:var(--ih-navy);color:#fff;justify-content:flex-end;font-family:'Playfair Display',Georgia,serif;font-size:1.14rem;}
-    .ih .ih-num {font-size:.82rem;letter-spacing:.03em;color:var(--ih-teal);font-weight:750;flex:none;}
+    .ih .ih-dimensions .ih-icon {width:40px;height:40px;border-radius:11px;}
+    .ih .ih-dimensions .ih-icon svg {width:23px;height:23px;}
+    main.ih > section.ih-feature {background:linear-gradient(120deg,var(--navy),var(--navy-2)) !important;color:#e1ebf0;}
+    .ih .ih-watch {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-areas:"video head" "video body";column-gap:clamp(24px,3.4vw,42px);}
+    .ih .ih-watch-head {grid-area:head;align-self:end;}
+    .ih .ih-watch-video {grid-area:video;align-self:center;}
+    .ih .ih-watch-body {grid-area:body;align-self:start;}
+    .ih .ih-watch .video-shell {border-color:#ffffff35;}
+    .ih .ih-watch h2 {color:#fff;font-size:clamp(1.55rem,2.3vw,1.95rem);}
+    .ih .ih-watch .ih-kicker,.ih .ih-watch .ih-card-link {color:#dfc49b;}
+    .ih .ih-watch-title {border-left:3px solid #dfc49b;padding-left:14px;color:#fff;font-weight:600;font-size:.96rem;line-height:1.45;}
+    .ih .ih-num {font-size:.82rem;letter-spacing:.03em;color:var(--ih-teal);font-weight:700;flex:none;}
     .ih .ih-note {font-size:.87rem;color:var(--ih-muted);}
     .ih .ih-rule {border-left:4px solid var(--ih-gold);padding:4px 0 4px 19px;margin:22px 0;color:var(--ih-ink);font-size:1.18rem;font-weight:700;}
-    .ih .ih-stage {padding:24px 22px;}
-    .ih .ih-stage .ih-icon {margin-bottom:18px;}
-    .ih .ih-stage .ih-card-label {margin-bottom:6px;}
-    .ih .ih-assure {display:flex;gap:20px;align-items:flex-start;margin-top:18px;}
-    .ih .ih-list {padding:0;list-style:none;margin:15px 0;}
-    .ih .ih-list li {position:relative;padding:8px 0 8px 26px;color:var(--ih-ink);}
-    .ih .ih-list li::before {content:'✓';position:absolute;left:0;color:var(--ih-teal);font-weight:bold;}
+    .ih .ih-stages {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:0;padding:0;}
+    .ih .ih-stage {position:relative;padding:20px;}
+    .ih .ih-stage-head {display:flex;align-items:center;gap:13px;margin-bottom:13px;}
+    .ih .ih-stage .ih-icon,.ih .ih-assure .ih-icon {width:44px;height:44px;border-radius:12px;}
+    .ih .ih-stage .ih-icon svg,.ih .ih-assure .ih-icon svg {width:25px;height:25px;}
+    .ih .ih-stage .ih-card-label {margin:0 0 1px;font-size:.7rem;line-height:1.3;}
+    .ih .ih-stage h3 {margin:0;font-size:1.18rem;}
+    .ih .ih-stage > p {font-size:.94rem;line-height:1.55;}
+    .ih .ih-stage:not(:last-child)::after {content:'';position:absolute;top:36px;right:-16px;width:9px;height:9px;border:solid var(--ih-teal);border-width:2px 2px 0 0;transform:rotate(45deg);}
+    .ih .ih-assure {display:flex;gap:16px;align-items:center;margin-top:24px;padding-top:22px;border-top:1px solid var(--ih-line);}
+    .ih .ih-assure p {font-size:.94rem;color:var(--ih-muted);max-width:95ch;}
+    .ih .ih-assure strong {color:var(--ih-ink);}
     .ih .ih-chart {margin:0;background:#fff;border:1px solid var(--ih-line);border-radius:12px;padding:24px;}
     .ih .ih-chart legend,.ih .ih-chart figcaption {font-size:.83rem;color:var(--ih-muted);}
-    .ih .ih-chart-row {margin:15px 0;}
-    .ih .ih-chart-label {font-size:.88rem;font-weight:650;color:var(--ih-ink);display:block;margin-bottom:6px;}
-    .ih .ih-barline {display:grid;grid-template-columns:1fr 36px;gap:8px;align-items:center;margin:4px 0;font-size:.78rem;color:var(--ih-muted);}
-    .ih .ih-track {background:#eef2f3;border-radius:3px;height:11px;overflow:hidden;}
-    .ih .ih-bar {display:block;height:100%;border-radius:3px;background:#91a8b8;}
-    .ih .ih-bar.ih-follow {background:var(--ih-teal);}
     .ih .ih-legend {display:flex;gap:15px;flex-wrap:wrap;font-size:.82rem;color:var(--ih-muted);margin:10px 0 14px;}
     .ih .ih-swatch {display:inline-block;width:11px;height:11px;margin-right:5px;border-radius:2px;background:#91a8b8;}
     .ih .ih-swatch.follow {background:var(--ih-teal);}
@@ -98,8 +133,8 @@
     .ih .ih-cta p {max-width:72ch;margin-inline:auto;}
     .ih .ih-cta .ih-buttons {justify-content:center;}
     .ih .ih-footer-note {font-size:.8rem;opacity:.86;margin-top:16px;}
-    @media(max-width:850px){.ih .ih-hero-grid,.ih .ih-two {grid-template-columns:1fr;}.ih .ih-four,.ih .ih-three {grid-template-columns:repeat(2,minmax(0,1fr));}.ih .ih-dimensions {grid-template-columns:repeat(3,minmax(0,1fr));}}
-    @media(max-width:520px){.ih .container {width:calc(100% - 32px);}.ih .ih-four,.ih .ih-three {grid-template-columns:1fr;}.ih .ih-dimensions {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}.ih .ih-dimensions li {padding:16px 14px;font-size:.93rem;gap:12px;}.ih .ih-icon {width:44px;height:44px;}.ih .ih-assure {flex-direction:column;gap:14px;}.ih .ih-card,.ih .ih-chart {padding:18px;}.ih .ih-buttons .ih-button {width:100%;}.ih .ih-engine {padding:15px;}}
+    @media(max-width:850px){.ih .ih-hero-grid,.ih .ih-two {grid-template-columns:1fr;}.ih .ih-four,.ih .ih-three {grid-template-columns:repeat(2,minmax(0,1fr));}.ih .ih-watch {grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "video" "body";}.ih .ih-watch-body {margin-top:20px;}.ih .ih-receive {grid-template-columns:minmax(0,1fr);}.ih .ih-stages {grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}.ih .ih-stage:not(:last-child)::after {display:none;}.ih .ih-dimensions {grid-template-columns:repeat(3,minmax(0,1fr));}}
+    @media(max-width:520px){.ih .container {width:calc(100% - 32px);}.ih .ih-four,.ih .ih-three {grid-template-columns:1fr;}.ih .ih-dimensions {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}.ih .ih-dimensions li {padding:11px 10px;font-size:.86rem;gap:9px;min-height:62px;}.ih .ih-dimensions .ih-icon {width:34px;height:34px;}.ih .ih-dimensions .ih-icon svg {width:20px;height:20px;}.ih .ih-dimensions .ih-dimensions-sum {font-size:.92rem;padding-inline:14px;}.ih .ih-stages {grid-template-columns:1fr;gap:12px;}.ih .ih-tiles {grid-template-columns:minmax(0,1fr);gap:10px;}.ih .ih-tiles li {padding:13px 15px;}.ih .ih-assure {align-items:flex-start;}.ih .ih-card,.ih .ih-chart {padding:18px;}.ih .ih-buttons .ih-button {width:100%;}.ih .ih-engine {padding:15px;}}
   </style>
 </head>
 <body>
@@ -118,7 +153,7 @@
         <p class="ih-kicker">Organizational Development • Assessment • Institutional Transformation</p>
         <h1>Institutional Health &amp; Change Readiness</h1>
         <p class="ih-tagline">Activate your engine of change.</p>
-        <p class="ih-lead"><strong>Understand your faculty. Diagnose your institutional culture. Build your capacity for transformation.</strong></p>
+        <p class="ih-lead"><strong>Build change with your faculty, not around them.</strong></p>
         <p class="ih-lead">A research-informed approach to faculty satisfaction measurement, organizational diagnostics, shared governance, and change readiness, designed for the distinctive needs of higher education.</p>
         <div class="ih-buttons"><a class="ih-button ih-button-primary" href="#contact">Request a Consultation</a><a class="ih-button ih-button-outline" href="#assessments">Explore the Assessments</a></div>
       </div>
@@ -137,12 +172,10 @@
 
   <section class="ih-section ih-white" id="why-it-matters">
     <div class="container">
-      <p class="ih-kicker">The human side of institutional transformation</p>
-      <h2>The future of the university begins with the people who make its mission possible.</h2>
-      <div class="ih-grid ih-two">
-        <div><p>Universities invest considerable resources in measuring student satisfaction, enrollment performance, financial sustainability, and institutional effectiveness. Yet one of their most important strategic assets—the faculty experience—can remain insufficiently understood.</p></div>
-        <div><p>Faculty satisfaction is not simply a human resources concern. It is a strategic institutional concern with implications for academic quality, retention, organizational culture, institutional trust, and the capacity for innovation.</p></div>
-      </div>
+      <p class="ih-kicker">Why It Matters</p>
+      <h2>Even the best strategy stalls when faculty don’t see themselves in it.</h2>
+      <p class="ih-intro">Every major change at a university depends on the people who teach, conduct research, and govern. What looks like resistance is often a sign that concerns went unheard until the decision had already been made.</p>
+      <p class="ih-rule">Institutional Health gives leaders the evidence to listen early, respond credibly, and earn the support that lasting change depends on.</p>
     </div>
   </section>
 
@@ -151,7 +184,7 @@
       <p class="ih-kicker">Flagship Assessment</p>
       <h2>Faculty Satisfaction &amp; Institutional Health Assessment</h2>
       <p class="ih-intro"><strong>Understand your faculty. Strengthen your institution.</strong> A multidimensional assessment approach designed to translate faculty perceptions into meaningful organizational insights and an evidence-informed basis for institutional improvement.</p>
-      <h3>Eleven dimensions of the faculty experience</h3>
+      <h3 class="ih-dim-title">Eleven dimensions of the faculty experience</h3>
       <ul class="ih-dimensions">
         <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 4.5V3h6v1.5M9 10h6M9 13.5h6M9 17h3.5"/></svg></span><span>Work Assignment</span></li>
         <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M6.5 19.5c0-3.3 2.4-5.5 5.5-5.5s5.5 2.2 5.5 5.5"/><circle cx="4.8" cy="10" r="2"/><circle cx="19.2" cy="10" r="2"/><path d="M1.5 17.5c0-2 1.2-3.3 3-3.5M22.500 17.500c0-2-1.200-3.300-3-3.500"/></svg></span><span>Sense of Belonging</span></li>
@@ -162,11 +195,26 @@
         <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14c.9 1.600 2.300 2.400 4 2.400s3.100-.8 4-2.400M9 9.300v.9M15 9.300v.9"/></svg></span><span>Faculty Morale</span></li>
         <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9.500L12 4l9 5.500zM4 20.500h16M6 9.500v8M10 9.500v8M14 9.500v8M18 9.500v8M5 17.500h14"/></svg></span><span>Shared Governance</span></li>
         <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.800 8.200l-2.300 5.300-5.300 2.300 2.300-5.300z"/></svg></span><span>Alignment with Core Values</span></li>
-        <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.500S3.500 15.500 3.500 9.300A4.600 4.600 0 0 1 12 6.800a4.600 4.600 0 0 1 8.500 2.500c0 6.200-8.500 11.200-8.500 11.200z"/><path d="M6.500 12h2.700l1.500-2.700 2.300 5 1.500-2.300h3"/></svg></span><span>Work Culture &amp; Well-Being</span></li>
+        <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.500S3.500 15.500 3.500 9.300A4.600 4.600 0 0 1 12 6.800a4.600 4.600 0 0 1 8.500 2.500c0 6.200-8.500 11.200-8.500 11.200z"/><path d="M6.500 12h2.700l1.500-2.700 2.300 5 1.500-2.300h3"/></svg></span><span>Work Culture &amp; <span style="white-space:nowrap">Well-Being</span></span></li>
         <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.500 20.500L9.500 10l4 6 2.500-3.500 5.500 8z"/><path d="M9.500 10V3.500l5 2-5 2"/></svg></span><span>Leadership Vision &amp; Efforts</span></li>
         <li class="ih-dimensions-sum" aria-hidden="true"><span>One integrated view of the faculty experience</span></li>
       </ul>
       <div class="ih-buttons"><a class="ih-button ih-button-primary" href="#contact">Request an Assessment Proposal</a><a class="ih-button ih-button-outline" href="#methodology">Explore the Methodology</a></div>
+    </div>
+  </section>
+
+  <section class="ih-section ih-feature" id="engine-of-change">
+    <div class="container ih-watch">
+      <div class="ih-watch-head">
+        <p class="ih-kicker">Featured Conversation</p>
+        <h2>Shared governance is not a barrier. It is the engine.</h2>
+      </div>
+      <div class="ih-watch-video"><div class="video-shell"><iframe src="https://www.youtube.com/embed/MjIpxXNp2L0?start=711" title="Could the Engine Be Mistaken for a Brake: Rethinking Shared Governance as the Enabler of Change" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div>
+      <div class="ih-watch-body">
+        <p>This central proposition of <em>Designing the Future University</em> reframes shared governance as a means of building legitimacy, aligning priorities, and fostering shared ownership of change.</p>
+        <p class="ih-watch-title">Could the Engine Be Mistaken for a Brake? Rethinking Shared Governance as the Enabler of Change</p>
+        <a class="ih-card-link" href="hebmic.html">Shared governance in HEBMIC →</a>
+      </div>
     </div>
   </section>
 
@@ -188,14 +236,26 @@
     <div class="container">
       <p class="ih-kicker">Our Approach</p>
       <h2>Moving beyond the conventional satisfaction survey</h2>
-      <p class="ih-intro">An engagement combines measurement, organizational diagnosis, and constructive dialogue. Its purpose is not simply to report perceptions, but to establish an informed basis for action.</p>
-      <div class="ih-grid ih-four">
-        <article class="ih-card ih-stage"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 20.500h17"/><rect x="5" y="12" width="3.500" height="8.500" rx=".6"/><rect x="10.250" y="7.500" width="3.500" height="13" rx=".6"/><rect x="15.500" y="3.500" width="3.500" height="17" rx=".6"/></svg></span><p class="ih-card-label">Step 1</p><h3>Measure</h3><p>Agree on assessment scope, confidentiality protections, and relevant questions. Collect faculty or stakeholder feedback systematically.</p></article>
-        <article class="ih-card ih-stage"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="7"/><path d="M15.700 15.700L21 21M6.800 10.800h1.900l1.300-2.600 1.700 4.600 1.200-2h1.300"/></svg></span><p class="ih-card-label">Step 2</p><h3>Diagnose</h3><p>Analyze patterns, variations, qualitative themes, and potential organizational vulnerabilities, with appropriate attention to response coverage and limitations.</p></article>
-        <article class="ih-card ih-stage"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8.700" cy="12" r="6"/><circle cx="15.300" cy="12" r="6"/></svg></span><p class="ih-card-label">Step 3</p><h3>Align</h3><p>Facilitate evidence-informed dialogue among faculty and institutional leaders to clarify priorities and opportunities for collaborative action.</p></article>
-        <article class="ih-card ih-stage"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8.500"/><path d="M15.500 6.500H21V12"/></svg></span><p class="ih-card-label">Step 4</p><h3>Transform</h3><p>Develop actionable recommendations, agree on improvement priorities, and consider follow-up measurement to monitor progress over time.</p></article>
-      </div>
-      <div class="ih-card ih-assure"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.500 2.800v5.400c0 4.600-3.100 8-7.500 9.800-4.400-1.800-7.500-5.200-7.500-9.800V5.800z"/><path d="M8.800 12l2.200 2.200 4.300-4.400"/></svg></span><div><h3>Confidentiality and responsible interpretation</h3><p>Access, retention, and permitted use are agreed before data collection. Results are reported in aggregate, with small groups suppressed or combined where necessary to reduce identification risk.</p></div></div>
+      <p class="ih-intro">The goal is not another report. It is an informed basis for action, developed with the people who will carry it out.</p>
+      <ol class="ih-stages">
+        <li class="ih-card ih-stage">
+          <div class="ih-stage-head"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 20.500h17"/><rect x="5" y="12" width="3.500" height="8.500" rx=".6"/><rect x="10.250" y="7.500" width="3.500" height="13" rx=".6"/><rect x="15.500" y="3.500" width="3.500" height="17" rx=".6"/></svg></span><div><p class="ih-card-label">Step 1</p><h3>Measure</h3></div></div>
+          <p>Agree on scope, questions, and confidentiality, then gather faculty or stakeholder feedback.</p>
+        </li>
+        <li class="ih-card ih-stage">
+          <div class="ih-stage-head"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="7"/><path d="M15.700 15.700L21 21M6.800 10.800h1.900l1.300-2.600 1.700 4.600 1.200-2h1.300"/></svg></span><div><p class="ih-card-label">Step 2</p><h3>Diagnose</h3></div></div>
+          <p>Identify patterns, themes, and vulnerabilities, and be clear about what the data can and cannot show.</p>
+        </li>
+        <li class="ih-card ih-stage">
+          <div class="ih-stage-head"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8.700" cy="12" r="6"/><circle cx="15.300" cy="12" r="6"/></svg></span><div><p class="ih-card-label">Step 3</p><h3>Align</h3></div></div>
+          <p>Bring faculty and leaders together around the evidence to agree on shared priorities.</p>
+        </li>
+        <li class="ih-card ih-stage">
+          <div class="ih-stage-head"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8.500"/><path d="M15.500 6.500H21V12"/></svg></span><div><p class="ih-card-label">Step 4</p><h3>Transform</h3></div></div>
+          <p>Turn those priorities into an action plan, with follow-up measurement to track progress.</p>
+        </li>
+      </ol>
+      <div class="ih-assure"><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.500 2.800v5.400c0 4.600-3.100 8-7.500 9.800-4.400-1.800-7.500-5.200-7.500-9.800V5.800z"/><path d="M8.800 12l2.200 2.200 4.300-4.400"/></svg></span><p><strong>Confidentiality comes first.</strong> Access, retention, and permitted use are agreed before data collection. Results are reported in aggregate, with small groups suppressed or combined where necessary to reduce identification risk.</p></div>
     </div>
   </section>
 
@@ -203,39 +263,38 @@
     <div class="container">
       <p class="ih-kicker">What Institutions Receive</p>
       <h2>From data to institutional decisions</h2>
-      <div class="ih-grid ih-two">
-        <div><p class="ih-intro">Depending on the agreed scope, an assessment engagement may include:</p>
-          <ul class="ih-list"><li>Confidential faculty or stakeholder survey administration</li><li>Comprehensive institutional assessment report</li><li>Executive-level findings and visual analytics</li><li>College and faculty-group comparisons, where confidentiality permits</li><li>Qualitative analysis of open-ended feedback</li><li>Strategic recommendations and priorities for action</li><li>Optional leadership presentations, workshops, and follow-up assessments</li></ul>
-        </div>
+      <p class="ih-intro">Each engagement is scoped to your needs and may include:</p>
+      <div class="ih-receive">
+        <ul class="ih-tiles">
+          <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4.500" width="14" height="16.500" rx="2"/><path d="M9 4.500V3h6v1.500M8.500 12.500l2.300 2.300 4.700-4.800"/></svg></span><div><h3>Confidential survey</h3><p>Administered for faculty or other stakeholders</p></div></li>
+          <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8.500L19 7.500V21H6z"/><path d="M14 3v5h5M9.500 17.500v-3M12.500 17.500v-6M15.500 17.500V13"/></svg></span><div><h3>Executive report</h3><p>Full findings with clear visual analytics</p></div></li>
+          <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20.500h16"/><rect x="5" y="9" width="5.500" height="11.500" rx=".6"/><rect x="13.500" y="4" width="5.500" height="16.500" rx=".6"/></svg></span><div><h3>Group comparisons</h3><p>By college or faculty group, where confidentiality permits</p></div></li>
+          <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4.500h16v11.500H11L6.500 20v-4H4z"/><path d="M8 8.700h8M8 12h5"/></svg></span><div><h3>Faculty voices</h3><p>Key themes from open-ended feedback</p></div></li>
+          <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4.500"/><circle cx="12" cy="12" r=".8"/></svg></span><div><h3>Priorities for action</h3><p>Strategic recommendations leaders can use</p></div></li>
+          <li><span class="ih-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 1 1-2.300-5.400L20 9.200"/><path d="M20 4.500v4.700h-4.700"/></svg></span><div><h3>Ongoing support</h3><p>Optional workshops and follow-up assessments</p></div></li>
+        </ul>
         <figure class="ih-chart" aria-label="Example chart comparing baseline and follow-up favorable response percentages using fictional data">
           <p class="ih-kicker">Illustrative assessment output</p><h3>Faculty experience over time</h3>
           <div class="ih-legend"><span><i class="ih-swatch" aria-hidden="true"></i>Baseline</span><span><i class="ih-swatch follow" aria-hidden="true"></i>Follow-up</span></div>
-          <div class="ih-chart-row"><span class="ih-chart-label">Sense of Belonging</span><div class="ih-barline" aria-label="Baseline 52 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar" style="width:52%"></span></div><span>52%</span></div><div class="ih-barline" aria-label="Follow-up 65 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar ih-follow" style="width:65%"></span></div><span>65%</span></div></div>
-          <div class="ih-chart-row"><span class="ih-chart-label">Shared Governance</span><div class="ih-barline" aria-label="Baseline 41 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar" style="width:41%"></span></div><span>41%</span></div><div class="ih-barline" aria-label="Follow-up 58 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar ih-follow" style="width:58%"></span></div><span>58%</span></div></div>
-          <div class="ih-chart-row"><span class="ih-chart-label">Work–Life Balance</span><div class="ih-barline" aria-label="Baseline 47 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar" style="width:47%"></span></div><span>47%</span></div><div class="ih-barline" aria-label="Follow-up 45 percent"><div class="ih-track" aria-hidden="true"><span class="ih-bar ih-follow" style="width:45%"></span></div><span>45%</span></div></div>
-          <figcaption>Illustrative synthetic data showing favorable response percentages on a 0–100% scale. Not results from any actual institution or evidence of service effectiveness.</figcaption>
+          <div class="ih-shift" role="img" aria-label="Sense of Belonging: baseline 52 percent, follow-up 65 percent">
+            <div class="ih-shift-top"><strong>Sense of Belonging</strong><span>52% → 65% <b>+13</b></span></div>
+            <div class="ih-shift-line"><i class="ih-link" style="left:52%;width:13%"></i><i class="ih-dot" style="left:52%"></i><i class="ih-dot ih-now" style="left:65%"></i></div>
+          </div>
+          <div class="ih-shift" role="img" aria-label="Shared Governance: baseline 41 percent, follow-up 58 percent">
+            <div class="ih-shift-top"><strong>Shared Governance</strong><span>41% → 58% <b>+17</b></span></div>
+            <div class="ih-shift-line"><i class="ih-link" style="left:41%;width:17%"></i><i class="ih-dot" style="left:41%"></i><i class="ih-dot ih-now" style="left:58%"></i></div>
+          </div>
+          <div class="ih-shift down" role="img" aria-label="Work–Life Balance: baseline 47 percent, follow-up 45 percent">
+            <div class="ih-shift-top"><strong>Work–Life Balance</strong><span>47% → 45% <b>−2</b></span></div>
+            <div class="ih-shift-line"><i class="ih-link" style="left:45%;width:2%"></i><i class="ih-dot" style="left:47%"></i><i class="ih-dot ih-now" style="left:45%"></i></div>
+          </div>
+          <figcaption>Illustrative synthetic data: percentage of favorable responses, 0–100%. Not results from any actual institution.</figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <section class="ih-section ih-soft" id="engine-of-change">
-    <div class="container ih-grid ih-two" style="gap:clamp(24px,4vw,48px);align-items:center">
-      <div>
-        <p class="ih-kicker">Shared Governance • The Engine of Change</p>
-        <h2>Shared governance is not a barrier. It is the engine.</h2>
-        <p class="ih-intro">This central proposition of <em>Designing the Future University</em> reframes shared governance as a means of mobilizing collective intelligence, building legitimacy, aligning institutional priorities, and fostering shared ownership of change.</p>
-        <a class="ih-card-link" href="hebmic.html">Explore shared governance within the HEBMIC framework →</a>
-      </div>
-      <div>
-        <div class="video-shell"><iframe src="https://www.youtube.com/embed/MjIpxXNp2L0?start=711" title="Could the Engine Be Mistaken for a Brake: Rethinking Shared Governance as the Enabler of Change" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <p class="ih-kicker" style="margin-top:18px">Featured Conversation</p>
-        <h3>Could the Engine Be Mistaken for a Brake? Rethinking Shared Governance as the Enabler of Change</h3>
-      </div>
-    </div>
-  </section>
-
-  <section class="ih-section ih-white" id="intellectual-foundation">
+  <section class="ih-section ih-soft" id="intellectual-foundation">
     <div class="container">
       <p class="ih-kicker">The Intellectual Foundation</p>
       <h2>Grounded in scholarship. Informed by leadership.</h2>
