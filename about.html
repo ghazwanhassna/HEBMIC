@@ -4,7 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Dr. Ghazwan Hassna | Designing the Future University</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Dr. Ghazwan Hassna is an associate professor, strategist, higher education and faculty governance leader, author, and creator of the HEBMIC methodology.">
+  <link rel="canonical" href="https://designingthefutureuniversity.com/about.html">
+  <link rel="icon" type="image/png" href="hebmic-logo.png">
+
+  <!-- Preview shown when the page is shared by email or on social media -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Designing the Future University">
+  <meta property="og:title" content="About Dr. Ghazwan Hassna | Designing the Future University">
+  <meta property="og:description" content="Dr. Ghazwan Hassna is an associate professor, strategist, higher education and faculty governance leader, author, and creator of the HEBMIC methodology.">
+  <meta property="og:url" content="https://designingthefutureuniversity.com/about.html">
+  <meta property="og:image" content="https://designingthefutureuniversity.com/author-placeholder.png">
+  <meta property="og:image:alt" content="Dr. Ghazwan Hassna">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="styles.css?v=2027-01">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FE141B1GD9"></script>
@@ -99,18 +113,32 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">Designing the Future University</a>
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="book.html">The Book</a>
         <a href="hebmic.html">HEBMIC</a>
         <a href="digital-library.html">Digital Library</a>
         <a href="hebmic-ai.html">HEBMIC AI</a>
         <a href="institutional-health.html">Institutional Health</a>
-        <a class="active" href="about.html">About</a>
+        <a class="active" aria-current="page" href="about.html">About</a>
         <a href="services.html">Services &amp; Contact</a>
       </nav>
     </div>
   </header>
+<script>
+/* Phone menu: collapses the links behind a button. Without this script the links simply stay visible. */
+(function () {
+  var header = document.querySelector('.site-header'), nav = header.querySelector('.nav'), b = document.createElement('button');
+  b.type = 'button'; b.className = 'menu-btn'; nav.id = 'site-nav';
+  b.setAttribute('aria-controls', 'site-nav');
+  b.innerHTML = '<span class="menu-icon" aria-hidden="true"></span><span class="menu-word">Menu</span>';
+  function set(open) { header.classList.toggle('menu-open', open); b.setAttribute('aria-expanded', open); b.lastChild.textContent = open ? 'Close' : 'Menu'; }
+  b.addEventListener('click', function () { set(!header.classList.contains('menu-open')); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && header.classList.contains('menu-open')) { set(false); b.focus(); } });
+  document.addEventListener('click', function (e) { if (!header.contains(e.target)) set(false); });
+  nav.parentNode.insertBefore(b, nav); header.classList.add('has-menu'); set(false);
+})();
+</script>
 
   <main>
 
@@ -119,7 +147,7 @@
         <div>
           <div class="eyebrow">About the Author</div>
           <h1>Dr. Ghazwan Hassna</h1>
-          <p class="lead">Higher education strategist, author, faculty governance leader, and creator of the HEBMIC methodology.</p>
+          <p class="lead">Associate Professor, strategist, higher education and faculty governance leader, author, and creator of the HEBMIC methodology.</p>
 
           <p>Dr. Ghazwan Hassna’s work focuses on helping colleges and universities rethink institutional strategy, business model innovation, shared governance, and long-term sustainability with clarity, legitimacy, and practical discipline.</p>
 
@@ -386,7 +414,7 @@
   </main>
 
   <footer class="footer">
-    <div class="container">© 2026 Dr. Ghazwan Hassna. For inquiries, contact <a class="contact-link" href="mailto:contact@hebmic.org">contact@hebmic.org</a>.</div>
+    <div class="container">© 2027 Dr. Ghazwan Hassna. For inquiries, contact <a class="contact-link" href="mailto:contact@hebmic.org">contact@hebmic.org</a>.</div>
   </footer>
 </body>
 </html>
