@@ -19,6 +19,71 @@
     gtag('config', 'G-FE141B1GD9');
   </script>
 
+  <style>
+    /* Page title: same serif heading font as the other pages */
+    .page-hero h1{margin:0 0 16px;font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.1rem,3.5vw,3.1rem);line-height:1.14;color:var(--navy)}
+    .hm-link{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+    #principles{scroll-margin-top:90px}
+    #methodology .section-intro,#methodology .hm-note{text-wrap:balance}
+    #methodology .section-intro{max-width:900px}
+
+    /* HEBMIC Methodology section (HEBMIC page) */
+
+    /* Each stage is one of the HEBMIC principle cards cut into an arrow shape.
+       .hm-shape draws it: the outer shape is the outline and top stripe, ::before is the white inside. */
+    .hm-model{--hm-gold:#fbf3dc;--hm-gold-line:#d4a227;--hm-ink:var(--navy,#18263f);margin:32px 0 0}
+    .hm-model .hm-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;margin:0;padding:0}
+    .hm-model .hm-stages li{position:relative;display:flex;flex-direction:column;margin:0;padding:0}
+    .hm-stages li:nth-child(1){--step:#1d5f9a}
+    .hm-stages li:nth-child(2){--step:#2d8c97}
+    .hm-stages li:nth-child(3){--step:#2aa37d}
+    .hm-stages li:nth-child(4){--step:#8d4f9b}
+    .hm-stages li:nth-child(5){--step:#d16c2d}
+    .hm-shape{position:absolute;inset:0 -18px 0 0;background:var(--step);clip-path:polygon(0 0,calc(100% - 24px) 0,100% 58px,calc(100% - 24px) 116px,calc(100% - 24px) calc(100% - 12px),calc(100% - 24.6px) calc(100% - 8.3px),calc(100% - 26.3px) calc(100% - 4.9px),calc(100% - 28.9px) calc(100% - 2.3px),calc(100% - 32.3px) calc(100% - 0.6px),calc(100% - 36px) 100%,12px 100%,8.3px calc(100% - 0.6px),4.9px calc(100% - 2.3px),2.3px calc(100% - 4.9px),0.6px calc(100% - 8.3px),0 calc(100% - 12px),0 116px,24px 58px)}
+    .hm-shape::before{content:"";position:absolute;inset:0;background:#fff;clip-path:polygon(4.1px 6px,calc(100% - 23.1px) 6px,calc(100% - 1.6px) 58px,calc(100% - 25.5px) 115.7px,calc(100% - 25.5px) calc(100% - 12px),calc(100% - 26px) calc(100% - 8.8px),calc(100% - 27.5px) calc(100% - 5.8px),calc(100% - 29.8px) calc(100% - 3.5px),calc(100% - 32.8px) calc(100% - 2px),calc(100% - 36px) calc(100% - 1.5px),12px calc(100% - 1.5px),8.8px calc(100% - 2px),5.8px calc(100% - 3.5px),3.5px calc(100% - 5.8px),2px calc(100% - 8.8px),1.5px calc(100% - 12px),1.5px 116.3px,25.6px 58px)}
+    .hm-stages li:first-child .hm-shape{clip-path:polygon(0 12px,0.6px 8.3px,2.3px 4.9px,4.9px 2.3px,8.3px 0.6px,12px 0,calc(100% - 24px) 0,100% 58px,calc(100% - 24px) 116px,calc(100% - 24px) calc(100% - 12px),calc(100% - 24.6px) calc(100% - 8.3px),calc(100% - 26.3px) calc(100% - 4.9px),calc(100% - 28.9px) calc(100% - 2.3px),calc(100% - 32.3px) calc(100% - 0.6px),calc(100% - 36px) 100%,12px 100%,8.3px calc(100% - 0.6px),4.9px calc(100% - 2.3px),2.3px calc(100% - 4.9px),0.6px calc(100% - 8.3px),0 calc(100% - 12px))}
+    .hm-stages li:first-child .hm-shape::before{clip-path:polygon(1.5px 12px,3.4px 6px,calc(100% - 23.1px) 6px,calc(100% - 1.6px) 58px,calc(100% - 25.5px) 115.7px,calc(100% - 25.5px) calc(100% - 12px),calc(100% - 26px) calc(100% - 8.8px),calc(100% - 27.5px) calc(100% - 5.8px),calc(100% - 29.8px) calc(100% - 3.5px),calc(100% - 32.8px) calc(100% - 2px),calc(100% - 36px) calc(100% - 1.5px),12px calc(100% - 1.5px),8.8px calc(100% - 2px),5.8px calc(100% - 3.5px),3.5px calc(100% - 5.8px),2px calc(100% - 8.8px),1.5px calc(100% - 12px))}
+    .hm-stages li:last-child .hm-shape{right:0;clip-path:polygon(0 0,calc(100% - 12px) 0,calc(100% - 8.3px) 0.6px,calc(100% - 4.9px) 2.3px,calc(100% - 2.3px) 4.9px,calc(100% - 0.6px) 8.3px,100% 12px,100% calc(100% - 12px),calc(100% - 0.6px) calc(100% - 8.3px),calc(100% - 2.3px) calc(100% - 4.9px),calc(100% - 4.9px) calc(100% - 2.3px),calc(100% - 8.3px) calc(100% - 0.6px),calc(100% - 12px) 100%,12px 100%,8.3px calc(100% - 0.6px),4.9px calc(100% - 2.3px),2.3px calc(100% - 4.9px),0.6px calc(100% - 8.3px),0 calc(100% - 12px),0 116px,24px 58px)}
+    .hm-stages li:last-child .hm-shape::before{clip-path:polygon(4.1px 6px,calc(100% - 3.4px) 6px,calc(100% - 1.5px) 12px,calc(100% - 1.5px) calc(100% - 12px),calc(100% - 2px) calc(100% - 8.8px),calc(100% - 3.5px) calc(100% - 5.8px),calc(100% - 5.8px) calc(100% - 3.5px),calc(100% - 8.8px) calc(100% - 2px),calc(100% - 12px) calc(100% - 1.5px),12px calc(100% - 1.5px),8.8px calc(100% - 2px),5.8px calc(100% - 3.5px),3.5px calc(100% - 5.8px),2px calc(100% - 8.8px),1.5px calc(100% - 12px),1.5px 116.3px,25.6px 58px)}
+    .hm-arrow{position:relative;display:flex;align-items:center;gap:11px;height:116px;padding:6px 0 0 34px}
+    .hm-stages li:first-child .hm-arrow{padding-left:22px}
+    .hm-stages li:last-child .hm-arrow{padding-right:16px}
+    .hm-mark{flex:none;width:44px;height:44px;border-radius:14px;background:var(--step);box-shadow:0 8px 18px rgba(15,23,42,.12)}
+    .hm-mark svg{display:block;width:44px;height:44px;padding:10px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+    .hm-model .hm-stages h3{margin:0;font-family:'Playfair Display',Georgia,serif;font-size:1.08rem;line-height:1.2;color:var(--navy,#18263f)}
+    .hm-model .hm-stages p{position:relative;flex:1;margin:0;padding:4px 16px 42px 34px;font-size:.95rem;line-height:1.55;color:var(--ink,#253142)}
+    .hm-model .hm-stages li:first-child p{padding-left:22px}
+
+    /* Gold pointers: ::after draws the outline, ::before the matching fill that opens into the base */
+    .hm-stages li::before,.hm-stages li::after{content:"";position:absolute;left:calc(50% - 3px);bottom:-7.5px;width:37px;height:20.5px;margin-left:-18.5px;background:var(--hm-gold-line);clip-path:polygon(50% 0,100% 100%,0 100%)}
+    .hm-stages li::before{z-index:1;bottom:-8.5px;width:34.6px;height:19.2px;margin-left:-17.3px;background:var(--hm-gold)}
+    .hm-stages li:last-child::before,.hm-stages li:last-child::after{left:50%}
+    .hm-base{margin-top:6px;padding:17px 20px 22px;border:1.5px solid var(--hm-gold-line);border-radius:12px;background:linear-gradient(to top,var(--hm-gold-line) 5px,var(--hm-gold) 5px);box-shadow:0 10px 24px rgba(15,23,42,.05);color:var(--hm-ink);text-align:center}
+    .hm-base-title{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
+    .hm-model .hm-note{margin:7px 0 0;font-size:.95rem;line-height:1.5;color:var(--ink,#253142)}
+    .hm-base strong{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;line-height:1.2}
+
+
+    /* Tablet and phone: stages stack and the base runs beside them */
+    @media(max-width:1100px){
+      .hm-model{display:grid;grid-template-columns:60px minmax(0,1fr)}
+      .hm-model .hm-stages{position:relative;z-index:1;grid-column:2;grid-row:1;grid-template-columns:minmax(0,1fr);gap:8px}
+      .hm-model .hm-stages li{display:block;padding:22px 20px 20px 30px;border:1.5px solid var(--step);border-radius:0 12px 12px 0;background:linear-gradient(var(--step) 5px,#fff 5px)}
+      .hm-shape{display:none}
+      .hm-stages li::before,.hm-stages li::after,.hm-stages li:last-child::before,.hm-stages li:last-child::after{left:-2.5px;top:50%;bottom:auto;width:14px;height:34px;margin:-17px 0 0;clip-path:polygon(0 0,100% 50%,0 100%)}
+      .hm-stages li::before,.hm-stages li:last-child::before{left:-3.5px;width:13.2px;height:33px;margin-top:-16.5px}
+      .hm-stages .hm-arrow,.hm-stages li:first-child .hm-arrow,.hm-stages li:last-child .hm-arrow{gap:14px;height:auto;margin:0 0 12px;padding:0}
+      .hm-model .hm-stages p,.hm-model .hm-stages li:first-child p,.hm-model .hm-stages li:last-child p{padding:0}
+      .hm-base{display:contents}
+      .hm-base-title{grid-column:1;grid-row:1;flex-wrap:nowrap;align-items:center;margin:0 -1px 0 0;padding:16px 0;border:1.5px solid var(--hm-gold-line);border-radius:0 12px 12px 0;background:var(--hm-gold);color:var(--hm-ink);writing-mode:vertical-rl;transform:rotate(180deg)}
+      .hm-model .hm-note{grid-column:1 / -1;margin:8px 0 0;padding:16px 20px 20px;border:1.5px solid var(--hm-gold-line);border-radius:12px;background:linear-gradient(to top,var(--hm-gold-line) 5px,var(--hm-gold) 5px)}
+    }
+    @media(max-width:720px){
+      .hm-model{grid-template-columns:52px minmax(0,1fr);margin:30px 0}
+      .hm-model .hm-stages li{padding-right:16px;padding-left:26px}
+    }
+  
+  </style>
 </head>
 <body>
 <header class="site-header">
@@ -244,9 +309,9 @@
   <section class="section">
     <div class="container content-grid">
       <article class="panel">
-        <div class="eyebrow">Design Principles</div>
+        <div class="eyebrow">What It Is</div>
         <h3>How the framework is built</h3>
-        <p>HEBMIC is designed to be mission-aligned, governance-legitimate, cross-functional, evidence-informed, iterative, and practical. It is meant to help leaders talk about institutional change with greater clarity and discipline.</p>
+        <p>HEBMIC is practical and cross-functional by design, and it rests on <a class="hm-link" href="#principles">six design principles</a>, from mission fidelity to strategic alignment. It is meant to help leaders talk about institutional change with greater clarity and discipline.</p>
       </article>
       <article class="panel">
         <div class="eyebrow">What It Solves</div>
@@ -256,46 +321,61 @@
     </div>
   </section>
 
-  <section class="section soft divider-top">
+  <section class="section soft divider-top" id="methodology">
     <div class="container">
       <div class="eyebrow">Methodology</div>
       <h2 class="section-title">Five stages, with shared governance across all of them</h2>
-      <p class="section-intro">Shared governance is not a single step in HEBMIC. It is embedded across the entire process as the engine of legitimacy, alignment, trust, and durable implementation.</p>
+      <p class="section-intro">Shared governance is not a single step in HEBMIC. It is embedded across the entire process as the engine of legitimacy, alignment, trust, and durable implementation. In HEBMIC, this engine is called System G.</p>
 
-  <div class="methodology-ring">
-    <div class="step">
-      <div class="step-num">1</div>
-      <h3>Diagnose</h3>
-      <p>Clarify challenges, urgency, and strategic implications.</p>
+      <div class="hm-model">
+        <ol class="hm-stages">
+          <li>
+            <span class="hm-shape" aria-hidden="true"></span>
+            <div class="hm-arrow">
+              <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.700 15.700L21 21M6.800 10.800h1.900l1.300-2.600 1.700 4.600 1.200-2h1.300"/></svg></div>
+              <h3>Diagnose</h3>
+            </div>
+            <p>Clarify pressures, risks, constraints, and strategic opportunities.</p>
+          </li>
+          <li>
+            <span class="hm-shape" aria-hidden="true"></span>
+            <div class="hm-arrow">
+              <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.500 6l5.500-2.500 6 2.500 5.500-2.500v14.500L15 20.500l-6-2.500-5.500 2.500zM9 3.500V18M15 6v14.500"/></svg></div>
+              <h3>Map</h3>
+            </div>
+            <p>Make the current institutional business model visible and legible.</p>
+          </li>
+          <li>
+            <span class="hm-shape" aria-hidden="true"></span>
+            <div class="hm-arrow">
+              <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1-4.500L16.500 4l3.500 3.500L8.500 19zM14 6.500l3.500 3.500"/></svg></div>
+              <h3>Design</h3>
+            </div>
+            <p>Develop mission-aligned innovation pathways and strategic options.</p>
+          </li>
+          <li>
+            <span class="hm-shape" aria-hidden="true"></span>
+            <div class="hm-arrow">
+              <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.500" cy="18.500" r="2"/><path d="M7.500 18.500h7a3.500 3.500 0 0 0 0-7h-5a3.500 3.500 0 0 1 0-7H14"/><path d="M15.500 4.500l1.700 1.700 3.300-3.400"/></svg></div>
+              <h3>Roadmap &amp; Approval</h3>
+            </div>
+            <p>Sequence the work and secure legitimacy through shared governance and transparency.</p>
+          </li>
+          <li>
+            <span class="hm-shape" aria-hidden="true"></span>
+            <div class="hm-arrow">
+              <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8.500M15.500 6.500H21V12"/></svg></div>
+              <h3>Implement &amp; Scale</h3>
+            </div>
+            <p>Move from aspiration to pilots, evaluation, learning, scaling, or responsible sunset decisions.</p>
+          </li>
+        </ol>
+        <div class="hm-base">
+          <div class="hm-base-title"><strong>Shared Governance</strong><span>The engine across all five stages</span></div>
+          <p class="hm-note">Legitimacy, participation, transparency, consultation, and decision clarity are not outside the framework. They are part of how the framework works.</p>
+        </div>
+      </div>
     </div>
-    <div class="step">
-      <div class="step-num">2</div>
-      <h3>Map</h3>
-      <p>Make the as-is model visible and legible.</p>
-    </div>
-    <div class="step">
-      <div class="step-num">3</div>
-      <h3>Design</h3>
-      <p>Develop pathways, scenarios, and options.</p>
-    </div>
-    <div class="step">
-      <div class="step-num">4</div>
-      <h3>Roadmap &amp; Approval</h3>
-      <p>Sequence the work and move it through legitimate governance.</p>
-    </div>
-    <div class="step">
-      <div class="step-num">5</div>
-      <h3>Implement &amp; Scale</h3>
-      <p>Pilot, evaluate, refine, scale, or sunset initiatives.</p>
-    </div>
-  </div>
-
-  <div class="methodology-center">
-    <div class="eyebrow">System G</div>
-    <h3 style="margin:0 0 8px;color:var(--navy);font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;">Shared Governance Across All Five Stages</h3>
-    <p style="margin:0;color:var(--muted);">Legitimacy, participation, transparency, consultation, and decision clarity are not outside the framework. They are part of how the framework works.</p>
-  </div>
-</div>
 
   </section>
 
@@ -312,7 +392,7 @@
     </div>
   </section>
 
-  <section class="section divider-top hebmic-principles-section">
+  <section class="section divider-top hebmic-principles-section" id="principles">
     <div class="container">
       <div class="eyebrow">Design Principles</div>
       <h2 class="section-title">Six design principles of HEBMIC</h2>
