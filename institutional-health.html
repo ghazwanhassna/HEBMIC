@@ -10,7 +10,12 @@
   <meta property="og:description" content="Understand your faculty. Diagnose your institutional culture. Build your capacity for transformation.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://designingthefutureuniversity.com/institutional-health.html">
-  <link rel="stylesheet" href="styles.css">
+  <meta property="og:site_name" content="Designing the Future University">
+  <meta property="og:image" content="https://designingthefutureuniversity.com/hebmic-logo.png">
+  <meta property="og:image:alt" content="HEBMIC logo">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="hebmic-logo.png">
+  <link rel="stylesheet" href="styles.css?v=2027-01">
   <!-- Google tag (gtag.js) — consistent with the existing website -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FE141B1GD9"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FE141B1GD9');</script>
@@ -145,6 +150,20 @@
     </nav>
   </div>
 </header>
+<script>
+/* Phone menu: collapses the links behind a button. Without this script the links simply stay visible. */
+(function () {
+  var header = document.querySelector('.site-header'), nav = header.querySelector('.nav'), b = document.createElement('button');
+  b.type = 'button'; b.className = 'menu-btn'; nav.id = 'site-nav';
+  b.setAttribute('aria-controls', 'site-nav');
+  b.innerHTML = '<span class="menu-icon" aria-hidden="true"></span><span class="menu-word">Menu</span>';
+  function set(open) { header.classList.toggle('menu-open', open); b.setAttribute('aria-expanded', open); b.lastChild.textContent = open ? 'Close' : 'Menu'; }
+  b.addEventListener('click', function () { set(!header.classList.contains('menu-open')); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && header.classList.contains('menu-open')) { set(false); b.focus(); } });
+  document.addEventListener('click', function (e) { if (!header.contains(e.target)) set(false); });
+  nav.parentNode.insertBefore(b, nav); header.classList.add('has-menu'); set(false);
+})();
+</script>
 <main class="ih">
   <section class="ih-hero">
     <div class="container ih-hero-grid">
@@ -289,7 +308,7 @@
     <div class="container">
       <p class="ih-kicker">The Intellectual Foundation</p>
       <h2>Grounded in scholarship. Informed by leadership.</h2>
-      <p class="ih-intro">Institutional Health was developed by Dr. Ghazwan Hassna, Associate Professor of Information Systems (Business Analytics), former elected Chair of the University Faculty Senate and Assembly (2022–2026), and creator of HEBMIC. His background combines graduate-level study in organizational change and development with experience in business analytics, faculty satisfaction measurement, and shared governance.</p>
+      <p class="ih-intro">Institutional Health was developed by Dr. Ghazwan Hassna, Associate Professor, former elected Chair of the University Faculty Senate and Assembly (2022–2026), and creator of HEBMIC. His background combines graduate-level study in organizational change and development with experience in business analytics, faculty satisfaction measurement, and shared governance.</p>
       <a class="ih-card-link" style="margin-top:0" href="about.html">About Dr. Ghazwan Hassna →</a>
     </div>
   </section>
@@ -305,6 +324,7 @@
     </div>
   </section>
 </main>
-<footer class="footer"><div class="container"><p>© 2026 Dr. Ghazwan Hassna. For inquiries, contact <a href="mailto:contact@hebmic.org">contact@hebmic.org</a>.</p></div></footer>
+<footer class="footer"><div class="container"><p>© 2027 Dr. Ghazwan Hassna. For inquiries, contact <a href="mailto:contact@hebmic.org">contact@hebmic.org</a>.</p></div></footer>
 </body>
 </html>
+
