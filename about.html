@@ -20,17 +20,29 @@
     .hm-card{padding:40px 44px}
     .hm-top{display:grid;grid-template-columns:180px minmax(0,1fr);gap:44px;align-items:center}
     .hm-top img{width:180px;height:auto}
-    .hm-top .section-intro{margin:0;max-width:none}
-    .hm-belief{margin:16px 0;color:var(--navy);font-weight:600}
-    .hm-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;list-style:none;margin:36px 0 0;padding:32px 0 0;border-top:1px solid var(--line)}
-    .hm-icon svg{display:block;width:30px;height:30px;fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-    .hm-steps h3{margin:14px 0 5px;font-size:1.04rem;line-height:1.3;color:var(--navy)}
-    .hm-steps p{margin:0;font-size:.92rem;line-height:1.5;color:var(--muted)}
-    .hm-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:36px}
-    .hm-foot p{margin:0;font-family:'Playfair Display',Georgia,serif;font-size:1.2rem;font-weight:600;color:var(--navy)}
+    .hm-card .section-intro{margin:0;max-width:none}
+    .hm-belief{margin:14px 0 0;color:var(--navy);font-weight:600}
+    .hm-model{margin:34px 0 30px;padding:24px;border-radius:20px;background:var(--surface-alt);border:1px solid var(--line)}
+    .hm-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;margin:0;padding:0}
+    .hm-arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;height:112px;margin-right:-14px;padding:0 24px 0 32px;background:var(--navy);color:#fff;text-align:center;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%,20px 50%)}
+    .hm-stages li:first-child .hm-arrow{padding-left:14px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%);border-radius:14px 0 0 14px}
+    .hm-stages li:last-child .hm-arrow{margin-right:0}
+    .hm-stages li:nth-child(even) .hm-arrow{background:#2f466d}
+    .hm-arrow svg{display:block;width:28px;height:28px;fill:none;stroke:#e3c878;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .hm-arrow h3{margin:0;font-size:1rem;line-height:1.25;color:#fff}
+    .hm-stages p{margin:16px 0 20px;padding:0 12px 0 20px;font-size:.9rem;line-height:1.5;color:var(--muted);text-align:center}
+    .hm-stages li:first-child p{padding-left:6px}
+    .hm-base{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:4px 14px;padding:16px 20px;border-radius:14px;background:var(--gold-soft);border:1px solid #dccb95;color:var(--navy);text-align:center}
+    .hm-base strong{font-family:'Playfair Display',Georgia,serif;font-size:1.25rem}
+    .hm-foot{display:flex;justify-content:space-between;align-items:center;gap:40px}
     .hm-foot .btn{flex:none}
-    @media(max-width:980px){.hm-steps{grid-template-columns:minmax(0,1fr);gap:20px}.hm-steps li{display:flex;gap:18px;align-items:flex-start}.hm-steps h3{margin:0 0 2px}}
-    @media(max-width:720px){.hm-card{padding:26px 20px}.hm-top{grid-template-columns:minmax(0,1fr);gap:22px}.hm-top img{width:130px}.hm-steps{margin-top:30px;padding-top:26px}.hm-foot{flex-direction:column;align-items:flex-start;gap:18px}}
+    @media(max-width:980px){
+      .hm-stages{grid-template-columns:minmax(0,1fr)}
+      .hm-arrow,.hm-stages li:first-child .hm-arrow{flex-direction:row;gap:12px;height:64px;margin:0;padding:0 16px 10px;border-radius:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),50% 100%,0 calc(100% - 12px))}
+      .hm-stages p,.hm-stages li:first-child p{margin:8px 0 16px;padding:0 10px}
+      .hm-foot{flex-direction:column;align-items:flex-start;gap:20px}
+    }
+    @media(max-width:720px){.hm-card{padding:26px 18px}.hm-top{grid-template-columns:minmax(0,1fr);gap:22px}.hm-top img{width:130px}.hm-model{padding:14px}.hm-foot .btn{width:100%}}
   </style>
 </head>
 
@@ -196,24 +208,43 @@
     <section class="section white" id="hebmic-methodology">
       <div class="container">
         <div class="framework-card hm-card">
-        <div class="hm-top">
-          <img src="hebmic-logo.png" alt="HEBMIC logo">
-          <div>
-            <div class="eyebrow">The HEBMIC Methodology</div>
-            <h2 class="section-title">A practical framework for institutional responsibility</h2>
-            <p class="section-intro">HEBMIC is not presented as a universal solution or a promise of easy transformation. It is a structured methodology for helping leaders ask better questions, clarify tradeoffs, diagnose institutional realities, and design more coherent paths forward.</p>
-            <p class="hm-belief">Dr. Hassna’s work is grounded in a simple belief: higher education needs strategic renewal, but that renewal must be intellectually honest, institutionally legitimate, and mission-conscious.</p>
-            <p class="section-intro">The goal is not to make universities less human or more corporate. It is to help them understand their business models clearly enough to protect what matters most: students, learning, scholarship, faculty and staff, institutional integrity, and public trust.</p>
+          <div class="hm-top">
+            <img src="hebmic-logo.png" alt="HEBMIC logo">
+            <div>
+              <div class="eyebrow">The HEBMIC Methodology</div>
+              <h2 class="section-title">A practical framework for institutional responsibility</h2>
+              <p class="section-intro">HEBMIC is not presented as a universal solution or a promise of easy transformation. It is a structured methodology for helping leaders ask better questions, clarify tradeoffs, diagnose institutional realities, and design more coherent paths forward.</p>
+              <p class="hm-belief">Dr. Hassna’s work is grounded in a simple belief: higher education needs strategic renewal, but that renewal must be intellectually honest, institutionally legitimate, and mission-conscious.</p>
+            </div>
           </div>
-        </div>
-        <ol class="hm-steps">
-          <li><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.700 15.700L21 21M6.800 10.800h1.900l1.300-2.600 1.700 4.600 1.200-2h1.300"/></svg></span><div><h3>Diagnose</h3><p>Clarify pressures, risks, constraints, and strategic opportunities.</p></div></li>
-          <li><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.500 6l5.500-2.500 6 2.500 5.500-2.500v14.500L15 20.500l-6-2.500-5.500 2.500zM9 3.500V18M15 6v14.500"/></svg></span><div><h3>Map</h3><p>Make the current institutional business model visible and legible.</p></div></li>
-          <li><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1-4.500L16.500 4l3.500 3.500L8.500 19zM14 6.500l3.500 3.500"/></svg></span><div><h3>Design</h3><p>Develop mission-aligned innovation pathways and strategic options.</p></div></li>
-          <li><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.500" cy="18.500" r="2"/><path d="M7.500 18.500h7a3.500 3.500 0 0 0 0-7h-5a3.500 3.500 0 0 1 0-7H14"/><path d="M15.500 4.500l1.700 1.700 3.300-3.400"/></svg></span><div><h3>Roadmap &amp; Approval</h3><p>Sequence the work and secure legitimacy through shared governance and transparency.</p></div></li>
-          <li><span class="hm-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8.500M15.500 6.500H21V12"/></svg></span><div><h3>Implement &amp; Scale</h3><p>Move from aspiration to pilots, evaluation, learning, scaling, or responsible sunset decisions.</p></div></li>
-        </ol>
-        <div class="hm-foot"><p>Shared governance is the engine across all five stages.</p><a class="btn btn-secondary" href="hebmic.html">Explore the Framework</a></div>
+
+          <div class="hm-model">
+            <ol class="hm-stages">
+              <li>
+                <div class="hm-arrow"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.700 15.700L21 21M6.800 10.800h1.900l1.300-2.600 1.700 4.600 1.200-2h1.300"/></svg></span><h3>Diagnose</h3></div>
+                <p>Clarify pressures, risks, constraints, and strategic opportunities.</p>
+              </li>
+              <li>
+                <div class="hm-arrow"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.500 6l5.500-2.500 6 2.500 5.500-2.500v14.500L15 20.500l-6-2.500-5.500 2.500zM9 3.500V18M15 6v14.500"/></svg></span><h3>Map</h3></div>
+                <p>Make the current institutional business model visible and legible.</p>
+              </li>
+              <li>
+                <div class="hm-arrow"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1-4.500L16.500 4l3.500 3.500L8.500 19zM14 6.500l3.500 3.500"/></svg></span><h3>Design</h3></div>
+                <p>Develop mission-aligned innovation pathways and strategic options.</p>
+              </li>
+              <li>
+                <div class="hm-arrow"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.500" cy="18.500" r="2"/><path d="M7.500 18.500h7a3.500 3.500 0 0 0 0-7h-5a3.500 3.500 0 0 1 0-7H14"/><path d="M15.500 4.500l1.700 1.700 3.300-3.400"/></svg></span><h3>Roadmap &amp; Approval</h3></div>
+                <p>Sequence the work and secure legitimacy through shared governance and transparency.</p>
+              </li>
+              <li>
+                <div class="hm-arrow"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8.500M15.500 6.500H21V12"/></svg></span><h3>Implement &amp; Scale</h3></div>
+                <p>Move from aspiration to pilots, evaluation, learning, scaling, or responsible sunset decisions.</p>
+              </li>
+            </ol>
+            <div class="hm-base"><strong>Shared Governance</strong><span>The engine across all five stages</span></div>
+          </div>
+
+          <div class="hm-foot"><p class="section-intro">The goal is not to make universities less human or more corporate. It is to help them understand their business models clearly enough to protect what matters most: students, learning, scholarship, faculty and staff, institutional integrity, and public trust.</p><a class="btn btn-primary" href="hebmic.html">Explore the Framework</a></div>
         </div>
       </div>
     </section>
