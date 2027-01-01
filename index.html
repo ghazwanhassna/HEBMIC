@@ -1,4 +1,16 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Designing the Future University</title><link rel="stylesheet" href="styles.css">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Designing the Future University</title>
+  <meta name="description" content="Designing the Future University brings together a forthcoming book, the HEBMIC framework, and institutional health assessments to help higher education leaders navigate change.">
+  <link rel="canonical" href="https://designingthefutureuniversity.com/">
+  <link rel="icon" type="image/png" href="hebmic-logo.png">
+  <!-- Preview shown when the page is shared by email or on social media -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Designing the Future University">
+  <meta property="og:title" content="Designing the Future University">
+  <meta property="og:description" content="Designing the Future University brings together a forthcoming book, the HEBMIC framework, and institutional health assessments to help higher education leaders navigate change.">
+  <meta property="og:url" content="https://designingthefutureuniversity.com/">
+  <meta property="og:image" content="https://designingthefutureuniversity.com/front-cover-crop.png">
+  <meta property="og:image:alt" content="Book cover for Designing the Future University">
+  <meta name="twitter:card" content="summary"><link rel="stylesheet" href="styles.css?v=2027-01">
 
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FE141B1GD9"></script>
@@ -10,8 +22,83 @@
   gtag('config', 'G-FE141B1GD9');
 </script>
 
+<style>
+    /* Video beside its introduction */
+    .video-row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center}
+    @media(max-width:900px){.video-row{grid-template-columns:minmax(0,1fr);gap:28px}}
+
+    /* HEBMIC Methodology section (Home page) */
+
+    /* Each stage is one of the HEBMIC principle cards cut into an arrow shape.
+       .hm-shape draws it: the outer shape is the outline and top stripe, ::before is the white inside. */
+    .hm-model{--hm-gold:#fbf3dc;--hm-gold-line:#d4a227;--hm-ink:var(--navy,#18263f);margin:32px 0 0}
+    .hm-model .hm-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;margin:0;padding:0}
+    .hm-model .hm-stages li{position:relative;display:flex;flex-direction:column;margin:0;padding:0}
+    .hm-stages li:nth-child(1){--step:#1d5f9a}
+    .hm-stages li:nth-child(2){--step:#2d8c97}
+    .hm-stages li:nth-child(3){--step:#2aa37d}
+    .hm-stages li:nth-child(4){--step:#8d4f9b}
+    .hm-stages li:nth-child(5){--step:#d16c2d}
+    .hm-shape{position:absolute;inset:0 -18px 0 0;background:var(--step);clip-path:polygon(0 0,calc(100% - 24px) 0,100% 58px,calc(100% - 24px) 116px,calc(100% - 24px) calc(100% - 12px),calc(100% - 24.6px) calc(100% - 8.3px),calc(100% - 26.3px) calc(100% - 4.9px),calc(100% - 28.9px) calc(100% - 2.3px),calc(100% - 32.3px) calc(100% - 0.6px),calc(100% - 36px) 100%,12px 100%,8.3px calc(100% - 0.6px),4.9px calc(100% - 2.3px),2.3px calc(100% - 4.9px),0.6px calc(100% - 8.3px),0 calc(100% - 12px),0 116px,24px 58px)}
+    .hm-shape::before{content:"";position:absolute;inset:0;background:#fff;clip-path:polygon(4.1px 6px,calc(100% - 23.1px) 6px,calc(100% - 1.6px) 58px,calc(100% - 25.5px) 115.7px,calc(100% - 25.5px) calc(100% - 12px),calc(100% - 26px) calc(100% - 8.8px),calc(100% - 27.5px) calc(100% - 5.8px),calc(100% - 29.8px) calc(100% - 3.5px),calc(100% - 32.8px) calc(100% - 2px),calc(100% - 36px) calc(100% - 1.5px),12px calc(100% - 1.5px),8.8px calc(100% - 2px),5.8px calc(100% - 3.5px),3.5px calc(100% - 5.8px),2px calc(100% - 8.8px),1.5px calc(100% - 12px),1.5px 116.3px,25.6px 58px)}
+    .hm-stages li:first-child .hm-shape{clip-path:polygon(0 12px,0.6px 8.3px,2.3px 4.9px,4.9px 2.3px,8.3px 0.6px,12px 0,calc(100% - 24px) 0,100% 58px,calc(100% - 24px) 116px,calc(100% - 24px) calc(100% - 12px),calc(100% - 24.6px) calc(100% - 8.3px),calc(100% - 26.3px) calc(100% - 4.9px),calc(100% - 28.9px) calc(100% - 2.3px),calc(100% - 32.3px) calc(100% - 0.6px),calc(100% - 36px) 100%,12px 100%,8.3px calc(100% - 0.6px),4.9px calc(100% - 2.3px),2.3px calc(100% - 4.9px),0.6px calc(100% - 8.3px),0 calc(100% - 12px))}
+    .hm-stages li:first-child .hm-shape::before{clip-path:polygon(1.5px 12px,3.4px 6px,calc(100% - 23.1px) 6px,calc(100% - 1.6px) 58px,calc(100% - 25.5px) 115.7px,calc(100% - 25.5px) calc(100% - 12px),calc(100% - 26px) calc(100% - 8.8px),calc(100% - 27.5px) calc(100% - 5.8px),calc(100% - 29.8px) calc(100% - 3.5px),calc(100% - 32.8px) calc(100% - 2px),calc(100% - 36px) calc(100% - 1.5px),12px calc(100% - 1.5px),8.8px calc(100% - 2px),5.8px calc(100% - 3.5px),3.5px calc(100% - 5.8px),2px calc(100% - 8.8px),1.5px calc(100% - 12px))}
+    .hm-stages li:last-child .hm-shape{right:0;clip-path:polygon(0 0,calc(100% - 12px) 0,calc(100% - 8.3px) 0.6px,calc(100% - 4.9px) 2.3px,calc(100% - 2.3px) 4.9px,calc(100% - 0.6px) 8.3px,100% 12px,100% calc(100% - 12px),calc(100% - 0.6px) calc(100% - 8.3px),calc(100% - 2.3px) calc(100% - 4.9px),calc(100% - 4.9px) calc(100% - 2.3px),calc(100% - 8.3px) calc(100% - 0.6px),calc(100% - 12px) 100%,12px 100%,8.3px calc(100% - 0.6px),4.9px calc(100% - 2.3px),2.3px calc(100% - 4.9px),0.6px calc(100% - 8.3px),0 calc(100% - 12px),0 116px,24px 58px)}
+    .hm-stages li:last-child .hm-shape::before{clip-path:polygon(4.1px 6px,calc(100% - 3.4px) 6px,calc(100% - 1.5px) 12px,calc(100% - 1.5px) calc(100% - 12px),calc(100% - 2px) calc(100% - 8.8px),calc(100% - 3.5px) calc(100% - 5.8px),calc(100% - 5.8px) calc(100% - 3.5px),calc(100% - 8.8px) calc(100% - 2px),calc(100% - 12px) calc(100% - 1.5px),12px calc(100% - 1.5px),8.8px calc(100% - 2px),5.8px calc(100% - 3.5px),3.5px calc(100% - 5.8px),2px calc(100% - 8.8px),1.5px calc(100% - 12px),1.5px 116.3px,25.6px 58px)}
+    .hm-arrow{position:relative;display:flex;align-items:center;gap:11px;height:116px;padding:6px 0 0 34px}
+    .hm-stages li:first-child .hm-arrow{padding-left:22px}
+    .hm-stages li:last-child .hm-arrow{padding-right:16px}
+    .hm-mark{flex:none;width:44px;height:44px;border-radius:14px;background:var(--step);box-shadow:0 8px 18px rgba(15,23,42,.12)}
+    .hm-mark svg{display:block;width:44px;height:44px;padding:10px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+    .hm-model .hm-stages h3{margin:0;font-family:'Playfair Display',Georgia,serif;font-size:1.08rem;line-height:1.2;color:var(--navy,#18263f)}
+    .hm-model .hm-stages p{position:relative;flex:1;margin:0;padding:4px 16px 42px 34px;font-size:.95rem;line-height:1.55;color:var(--ink,#253142)}
+    .hm-model .hm-stages li:first-child p{padding-left:22px}
+
+    /* Gold pointers: ::after draws the outline, ::before the matching fill that opens into the base */
+    .hm-stages li::before,.hm-stages li::after{content:"";position:absolute;left:calc(50% - 3px);bottom:-7.5px;width:37px;height:20.5px;margin-left:-18.5px;background:var(--hm-gold-line);clip-path:polygon(50% 0,100% 100%,0 100%)}
+    .hm-stages li::before{z-index:1;bottom:-8.5px;width:34.6px;height:19.2px;margin-left:-17.3px;background:var(--hm-gold)}
+    .hm-stages li:last-child::before,.hm-stages li:last-child::after{left:50%}
+    .hm-base{margin-top:6px;padding:17px 20px 22px;border:1.5px solid var(--hm-gold-line);border-radius:12px;background:linear-gradient(to top,var(--hm-gold-line) 5px,var(--hm-gold) 5px);box-shadow:0 10px 24px rgba(15,23,42,.05);color:var(--hm-ink);text-align:center}
+    .hm-base-title{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
+    .hm-model .hm-note{margin:7px 0 0;font-size:.95rem;line-height:1.5;color:var(--ink,#253142)}
+    .hm-base strong{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;line-height:1.2}
+
+
+    /* Tablet and phone: stages stack and the base runs beside them */
+    @media(max-width:1100px){
+      .hm-model{display:grid;grid-template-columns:60px minmax(0,1fr)}
+      .hm-model .hm-stages{position:relative;z-index:1;grid-column:2;grid-row:1;grid-template-columns:minmax(0,1fr);gap:8px}
+      .hm-model .hm-stages li{display:block;padding:22px 20px 20px 30px;border:1.5px solid var(--step);border-radius:0 12px 12px 0;background:linear-gradient(var(--step) 5px,#fff 5px)}
+      .hm-shape{display:none}
+      .hm-stages li::before,.hm-stages li::after,.hm-stages li:last-child::before,.hm-stages li:last-child::after{left:-2.5px;top:50%;bottom:auto;width:14px;height:34px;margin:-17px 0 0;clip-path:polygon(0 0,100% 50%,0 100%)}
+      .hm-stages li::before,.hm-stages li:last-child::before{left:-3.5px;width:13.2px;height:33px;margin-top:-16.5px}
+      .hm-stages .hm-arrow,.hm-stages li:first-child .hm-arrow,.hm-stages li:last-child .hm-arrow{gap:14px;height:auto;margin:0 0 12px;padding:0}
+      .hm-model .hm-stages p,.hm-model .hm-stages li:first-child p,.hm-model .hm-stages li:last-child p{padding:0}
+      .hm-base{display:contents}
+      .hm-base-title{grid-column:1;grid-row:1;flex-wrap:nowrap;align-items:center;margin:0 -1px 0 0;padding:16px 0;border:1.5px solid var(--hm-gold-line);border-radius:0 12px 12px 0;background:var(--hm-gold);color:var(--hm-ink);writing-mode:vertical-rl;transform:rotate(180deg)}
+      .hm-model .hm-note{grid-column:1 / -1;margin:8px 0 0;padding:16px 20px 20px;border:1.5px solid var(--hm-gold-line);border-radius:12px;background:linear-gradient(to top,var(--hm-gold-line) 5px,var(--hm-gold) 5px)}
+    }
+    @media(max-width:720px){
+      .hm-model{grid-template-columns:52px minmax(0,1fr);margin:30px 0}
+      .hm-model .hm-stages li{padding-right:16px;padding-left:26px}
+    }
+</style>
 </head><body>
-<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">Designing the Future University</a><nav class="nav"><a class="active" href="index.html">Home</a><a href="book.html">The Book</a><a href="hebmic.html">HEBMIC</a><a href="digital-library.html">Digital Library</a><a href="hebmic-ai.html">HEBMIC AI</a><a href="institutional-health.html">Institutional Health</a><a href="about.html">About</a><a href="services.html">Services &amp; Contact</a></nav></div></header>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">Designing the Future University</a><nav class="nav" aria-label="Main navigation"><a class="active" aria-current="page" href="index.html">Home</a><a href="book.html">The Book</a><a href="hebmic.html">HEBMIC</a><a href="digital-library.html">Digital Library</a><a href="hebmic-ai.html">HEBMIC AI</a><a href="institutional-health.html">Institutional Health</a><a href="about.html">About</a><a href="services.html">Services &amp; Contact</a></nav></div></header>
+<script>
+/* Phone menu: collapses the links behind a button. Without this script the links simply stay visible. */
+(function () {
+  var header = document.querySelector('.site-header'), nav = header.querySelector('.nav'), b = document.createElement('button');
+  b.type = 'button'; b.className = 'menu-btn'; nav.id = 'site-nav';
+  b.setAttribute('aria-controls', 'site-nav');
+  b.innerHTML = '<span class="menu-icon" aria-hidden="true"></span><span class="menu-word">Menu</span>';
+  function set(open) { header.classList.toggle('menu-open', open); b.setAttribute('aria-expanded', open); b.lastChild.textContent = open ? 'Close' : 'Menu'; }
+  b.addEventListener('click', function () { set(!header.classList.contains('menu-open')); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && header.classList.contains('menu-open')) { set(false); b.focus(); } });
+  document.addEventListener('click', function (e) { if (!header.contains(e.target)) set(false); });
+  nav.parentNode.insertBefore(b, nav); header.classList.add('has-menu'); set(false);
+})();
+</script>
 
 <main>
 <section class="hero"><div class="container hero-grid"><div><div class="eyebrow">Book • Framework • Platform</div><h1>Designing the Future University</h1><p class="lead">A strategic ecosystem that brings together the HEBMIC framework, institutional redesign methodology, institutional health assessments, digital conversations, and an emerging AI companion to help leaders navigate change with clarity, rigor, and purpose.</p><div class="button-row"><a class="btn btn-primary" href="book.html">Explore The Book</a><a class="btn btn-secondary" href="hebmic.html">Explore HEBMIC</a><a class="btn btn-secondary" href="#contact">Contact the Author</a></div></div><div class="hero-card"><img src="front-cover-crop.png" alt="Book cover for Designing the Future University"></div></div></section>
@@ -22,186 +109,217 @@
     <h2 class="section-title" style="margin-bottom:32px">What higher education leaders are saying</h2>
 
     <style>
-      #endorsements .endorsement-slider{position:relative;width:100%;}
-      #endorsements .endorsement-shell{display:grid;grid-template-columns:56px minmax(0,1fr) 56px;align-items:center;gap:18px;}
-      #endorsements .endorsement-track{position:relative;width:100%;min-width:0;}
-      #endorsements .endorsement-slide{display:none;}
-      #endorsements .endorsement-slide.active{display:block;}
-      #endorsements .endorsement-panel{width:100%;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:30px 32px;}
-      #endorsements .endorsement-quote{margin:0 0 18px;font-size:.98rem;line-height:1.68;color:var(--ink);}
-      #endorsements .endorsement-attrib{margin:0;font-size:.93rem;line-height:1.55;color:var(--muted);}
-      #endorsements .endorsement-attrib strong{color:var(--navy);}
-      #endorsements .endorsement-arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:1.35rem;cursor:pointer;box-shadow:0 8px 18px rgba(15,23,42,.05);display:flex;align-items:center;justify-content:center;}
-      #endorsements .endorsement-arrow:hover{background:var(--surface-alt);}
-      #endorsements .endorsement-meta{display:flex;justify-content:center;margin-top:18px;}
-      #endorsements .endorsement-dots{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;}
-      #endorsements .endorsement-dot{width:10px;height:10px;border-radius:50%;border:none;background:#cfd6e2;cursor:pointer;padding:0;}
-      #endorsements .endorsement-dot.active{background:var(--gold);}
-      @media (max-width:720px){
-        #endorsements .endorsement-shell{grid-template-columns:44px minmax(0,1fr) 44px;gap:10px;}
-        #endorsements .endorsement-panel{padding:24px 20px;}
-        #endorsements .endorsement-quote{font-size:.96rem;}
-        #endorsements .endorsement-arrow{width:40px;height:40px;font-size:1.15rem;}
-      }
+      /* Advance praise: three at a time (two on tablets, one on phones) */
+      .en-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr auto auto;gap:0 20px}
+      .en-card{display:grid;grid-row:span 3;grid-template-rows:1fr auto auto;grid-template-rows:subgrid;padding:28px 26px 24px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 10px 24px rgba(15,23,42,.05)}
+      .en-card[hidden]{display:none}
+      .en-pull{margin:0 0 22px;font-family:'Playfair Display',Georgia,serif;font-size:1.14rem;line-height:1.5;color:var(--navy)}
+      .en-who{margin:0;padding-top:16px;border-top:1px solid var(--line);font-size:.9rem;line-height:1.5;color:var(--muted)}
+      .en-who strong{display:block;font-size:1rem;color:var(--navy)}
+      .en-more{justify-self:start;margin-top:12px;padding:4px 0;border:0;background:none;font:600 .9rem/1.4 Inter,system-ui,sans-serif;color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px;cursor:pointer}
+      .en-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:24px}
+      .en-nav[hidden]{display:none}
+      .en-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--navy);cursor:pointer}
+      .en-btn:hover{border-color:var(--navy)}
+      .en-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .en-dots{display:flex;gap:2px}
+      .en-dot{width:24px;height:24px;padding:0;border:0;background:radial-gradient(circle,#c3ccda 5px,transparent 5.5px);cursor:pointer}
+      .en-dot[aria-current]{background:radial-gradient(circle,var(--gold) 5px,transparent 5.5px)}
+      .endorse :focus-visible,.en-dialog :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+      .en-dialog{width:min(680px,calc(100vw - 32px));max-height:min(88vh,840px);padding:36px 38px 32px;border:0;border-radius:22px;color:var(--ink);box-shadow:0 30px 80px rgba(15,23,42,.3)}
+      .en-dialog::backdrop{background:rgba(24,38,63,.55)}
+      .en-dialog .en-text p{margin:0 0 16px;font-size:1.02rem;line-height:1.7}
+      .en-dialog .btn{margin-top:22px;cursor:pointer;font-family:inherit}
+      @keyframes en-in{from{opacity:0}to{opacity:1}}
+      @media(prefers-reduced-motion:no-preference){.en-card.en-fade{animation:en-in .7s ease}}
+      @media(max-width:980px){.en-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media(max-width:720px){.en-grid{grid-template-columns:minmax(0,1fr)}.en-nav{gap:6px}.en-dots{gap:0}.en-dot{width:19px}.en-dialog{padding:26px 22px}}
     </style>
 
-    <div class="endorsement-slider" aria-label="Endorsements slider">
-      <div class="endorsement-shell">
-        <button class="endorsement-arrow endorsement-prev" type="button" aria-label="Previous endorsement">‹</button>
-        <div class="endorsement-track">
-          <article class="endorsement-slide active">
-            <div class="endorsement-panel">
-              <p class="endorsement-quote">“At a time when higher education leaders are grappling with profound institutional and strategic challenges, <em>Designing the Future University</em> offers a timely and practical contribution. Ghazwan Hassna brings forward a serious framework for thinking about innovation, governance, and institutional transformation. Presidents, provosts, trustees, and senior leaders will find in this work an important resource for engaging the future of higher education.”</p>
-              <p class="endorsement-attrib"><strong>John Y. Gotanda, JD</strong><br>President, Hawaiʻi Pacific University</p>
-            </div>
-          </article>
-          <article class="endorsement-slide">
-            <div class="endorsement-panel">
-              <p class="endorsement-quote">“From the perspective of institutional strategy and transformation, <em>Designing the Future University</em> is a timely and practical contribution to the challenges facing higher education today. Ghazwan Hassna offers a thoughtful framework for leaders working to rethink institutional models, navigate change responsibly, and align innovation with mission, governance, and long-term sustainability. This is a project that should be of interest to presidents, provosts, trustees, chief strategy officers, CFOs, and other senior leaders across higher education.”</p>
-              <p class="endorsement-attrib"><strong>Jennifer Walsh, PhD</strong><br>President, William Peace University; Former Senior Vice President and Chief Strategy Officer, Hawaiʻi Pacific University</p>
-            </div>
-          </article>
-          <article class="endorsement-slide">
-            <div class="endorsement-panel">
-              <p class="endorsement-quote">“Ghazwan Hassna is one of the most sophisticated analysts of big data in the academic world today, and has used his analytical skills to develop a practical and comprehensive response to challenges facing higher education. <em>Designing the Future University</em> is a smart and useful guide for senior leaders facing those challenges, and I highly recommend it.”</p>
-              <p class="endorsement-attrib"><strong>Susanne Woods, PhD</strong><br>Provost and Professor of English Emerita, Wheaton College (MA); Former Provost, Franklin &amp; Marshall College</p>
-            </div>
-          </article>
-          <article class="endorsement-slide">
-  <div class="endorsement-panel">
-    <p class="endorsement-quote">“Institutions of higher learning are under pressures our predecessors could scarcely imagine. It is not merely the amplitude of change that is challenging higher education today, but the speed and consistency of the change is forcing us to rethink our approach and in fact, our very notion of what it is to be a university. In <em>Designing the Future University</em>, Dr. Hassna offers leaders throughout higher education an opportunity to reframe the challenges and the solutions before them to steer their institutions with greater confidence and fidelity through these tumultuous times.”</p>
-    <p class="endorsement-attrib"><strong>Lance Wilhelm</strong><br>Chairman, Board of Trustees, Hawaiʻi Pacific University; President, The Wilhelm Group; Former Chair, Kamehameha Schools Board of Trustees</p>
-  </div>
-</article>
-          <article class="endorsement-slide">
-            <div class="endorsement-panel">
-              <p class="endorsement-quote">“Arguably, American higher education is facing a level of disruption unseen in its history. Declining public confidence, rising costs, reduced government funding, and increased student expectations are placing intense pressure on the very survival of many institutions across the nation. Colleges and universities must embrace an evolving business model, introduce greater transparency across their campuses, and empower the full institutional community through shared governance in order to survive and thrive in the future.<br><br>In my experience, however, very few higher education leaders are equipped with the tools needed to address these challenges. That is why I find Dr. Ghazwan Hassna’s work so compelling and so important at this moment. At last, a comprehensive model and practical guide that can help leaders assess their current realities and develop strategic pathways for future success. These tools should be embraced by trustees, executive teams, and faculty leaders alike as part of a shared institutional effort.<br><br>Well done, Dr. Hassna. Your work is critical to helping American higher education overcome its current business challenges and continue creating bright futures for our students.”</p>
-              <p class="endorsement-attrib"><strong>David Kostecki</strong><br>Interim Chief Financial Officer, William Peace University; Former Executive Vice President and Chief Financial Officer, Hawaiʻi Pacific University</p>
-            </div>
-          </article>
-          <article class="endorsement-slide">
-            <div class="endorsement-panel">
-              <p class="endorsement-quote">“As a relatively new CFO in higher education, I have found this work especially valuable in connecting financial realities with broader institutional strategy. Dr. Ghazwan Hassna reframes innovation not as episodic change, but as a disciplined, governed system tied to mission and financial sustainability. <em>Designing the Future University</em> offers a practical guide for leaders shaping the future of their institutions and is essential reading for presidents, provosts, CFOs, trustees, and senior educational leaders across the board.”</p>
-              <p class="endorsement-attrib"><strong>David LeNoir</strong><br>Senior Vice President and Chief Financial Officer, Hawaiʻi Pacific University</p>
-            </div>
-          </article>
-          <article class="endorsement-slide">
-            <div class="endorsement-panel">
-              <p class="endorsement-quote">“<em>Designing the Future University</em> brings a much-needed business model lens to some of the most pressing challenges facing higher education today. Dr. Ghazwan Hassna makes a compelling case that institutional sustainability, innovation, and mission are not separate conversations, but deeply connected leadership responsibilities. Through the Higher Education Business Model Innovation Compass (HEBMIC), he offers a practical and well-structured framework for helping leaders diagnose pressures, rethink institutional models, and move from strategic reflection to governed action. This is a timely and distinctive contribution that will be especially valuable to presidents, provosts, trustees, business deans, and other senior leaders working to strengthen the future of higher education.”</p>
-              <p class="endorsement-attrib"><strong>William “Bill” Rhey, PhD</strong><br>Retired Graduate Dean, University of Tampa; Former Business Dean, Chaminade University, Hawaiʻi Pacific University and Jacksonville University</p>
-            </div>
-          </article>
-          <article class="endorsement-slide">
-            <div class="endorsement-panel">
-              <p class="endorsement-quote">“<em>Designing the Future University</em> speaks directly to some of the most important challenges facing higher ed today. Dr. Hassna offers a thoughtful and practical framework for navigating institutional change in ways that align innovation with academic mission, shared governance, and long-term sustainability. This is a timely contribution for provosts and other academic leaders who prefer to be proactive rather than reactive as they work to shape the future of higher education.”</p>
-              <p class="endorsement-attrib"><strong>Brenda A. Jensen, PhD</strong><br>Acting Provost, Hawaiʻi Pacific University</p>
-            </div>
-          </article>
-          <article class="endorsement-slide">
-  <div class="endorsement-panel">
-    <p class="endorsement-quote">“As both an alumnus and a trustee, I care deeply about the future of higher education and the enduring mission of the institutions that shaped so many of us. The landscape is changing rapidly. Demographic shifts, evolving workforce demands, technological disruption, financial pressures, and changing student expectations are challenging long-held assumptions about how institutions operate and create value.</p>
-
-    <p class="endorsement-quote">What I appreciate about <em>Designing the Future University</em> is that Dr. Ghazwan Hassna does not simply describe these challenges. He offers a practical framework for addressing them. Through the Higher Education Business Model Innovation Compass (HEBMIC), he provides leaders and governing boards with a structured way to think about institutional sustainability, innovation, and mission stewardship. Equally important, he recognizes that meaningful change in higher education must be grounded in shared governance, transparency, and broad stakeholder engagement.</p>
-
-    <p class="endorsement-quote">This book is timely. At a time when higher education is being asked to rethink many of its traditional models, Dr. Hassna offers both a compelling vision and a practical roadmap for navigating the future with clarity, purpose, and confidence. I HIGHLY recommend!”</p>
-
-    <p class="endorsement-attrib"><strong>Christine Lanning</strong><br>President, Integrated Security Technologies; Trustee and Alumna, Hawaiʻi Pacific University</p>
-  </div>
-</article>
-          <article class="endorsement-slide">
-            <div class="endorsement-panel">
-              <p class="endorsement-quote">“In <em>Designing the Future University</em>, Dr. Ghazwan Hassna delivers a clear and compelling framework for navigating the structural and strategic challenges facing higher education today. By integrating research, practical leadership models, and applied learning resources, he moves beyond theory to provide actionable guidance for institutional transformation. Particularly notable is the work’s integration of the HEBMIC framework, shared governance, and practical leadership tools that help institutions move from insight to governed action. This is an important contribution to the field and a valuable resource for presidents, trustees, provosts, and senior leaders committed to strengthening institutional resilience and long-term relevance.”</p>
-              <p class="endorsement-attrib"><strong>Jeffrey Blake Rich</strong><br>Vice President and Chief Marketing &amp; Communications Officer, Hawaiʻi Pacific University</p>
-            </div>
-          </article>
-        </div>
-        <button class="endorsement-arrow endorsement-next" type="button" aria-label="Next endorsement">›</button>
+    <div class="endorse" role="group" aria-label="Advance praise">
+      <div class="en-grid">
+        <article class="en-card">
+          <p class="en-pull">“…<em>Designing the Future University</em> offers a timely and practical contribution. Ghazwan Hassna brings forward a serious framework for thinking about innovation, governance, and institutional transformation.”</p>
+          <p class="en-who"><strong>John Y. Gotanda, JD</strong><span>President, Hawaiʻi Pacific University</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: John Y. Gotanda, JD">Read in full</button>
+          <div class="en-full" hidden><p>“At a time when higher education leaders are grappling with profound institutional and strategic challenges, <em>Designing the Future University</em> offers a timely and practical contribution. Ghazwan Hassna brings forward a serious framework for thinking about innovation, governance, and institutional transformation. Presidents, provosts, trustees, and senior leaders will find in this work an important resource for engaging the future of higher education.”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“Ghazwan Hassna offers a thoughtful framework for leaders working to rethink institutional models, navigate change responsibly, and align innovation with mission, governance, and long-term sustainability.”</p>
+          <p class="en-who"><strong>Jennifer Walsh, PhD</strong><span>President, William Peace University</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: Jennifer Walsh, PhD">Read in full</button>
+          <div class="en-full" hidden><p>“From the perspective of institutional strategy and transformation, <em>Designing the Future University</em> is a timely and practical contribution to the challenges facing higher education today. Ghazwan Hassna offers a thoughtful framework for leaders working to rethink institutional models, navigate change responsibly, and align innovation with mission, governance, and long-term sustainability. This is a project that should be of interest to presidents, provosts, trustees, chief strategy officers, CFOs, and other senior leaders across higher education.”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“<em>Designing the Future University</em> is a smart and useful guide for senior leaders facing those challenges, and I highly recommend it.”</p>
+          <p class="en-who"><strong>Susanne Woods, PhD</strong><span>Provost and Professor of English Emerita, Wheaton College (MA)</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: Susanne Woods, PhD">Read in full</button>
+          <div class="en-full" hidden><p>“Ghazwan Hassna is one of the most sophisticated analysts of big data in the academic world today, and has used his analytical skills to develop a practical and comprehensive response to challenges facing higher education. <em>Designing the Future University</em> is a smart and useful guide for senior leaders facing those challenges, and I highly recommend it.”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“…Dr. Hassna offers leaders throughout higher education an opportunity to reframe the challenges and the solutions before them to steer their institutions with greater confidence and fidelity through these tumultuous times.”</p>
+          <p class="en-who"><strong>Lance Wilhelm</strong><span>Chairman, Board of Trustees, Hawaiʻi Pacific University; President, The Wilhelm Group; Former Chair, Kamehameha Schools Board of Trustees</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: Lance Wilhelm">Read in full</button>
+          <div class="en-full" hidden><p>“Institutions of higher learning are under pressures our predecessors could scarcely imagine. It is not merely the amplitude of change that is challenging higher education today, but the speed and consistency of the change is forcing us to rethink our approach and in fact, our very notion of what it is to be a university. In <em>Designing the Future University</em>, Dr. Hassna offers leaders throughout higher education an opportunity to reframe the challenges and the solutions before them to steer their institutions with greater confidence and fidelity through these tumultuous times.”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“At last, a comprehensive model and practical guide that can help leaders assess their current realities and develop strategic pathways for future success.”</p>
+          <p class="en-who"><strong>David Kostecki</strong><span>Interim Chief Financial Officer, William Peace University; Former Executive Vice President and Chief Financial Officer, Hawaiʻi Pacific University</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: David Kostecki">Read in full</button>
+          <div class="en-full" hidden><p>“Arguably, American higher education is facing a level of disruption unseen in its history. Declining public confidence, rising costs, reduced government funding, and increased student expectations are placing intense pressure on the very survival of many institutions across the nation. Colleges and universities must embrace an evolving business model, introduce greater transparency across their campuses, and empower the full institutional community through shared governance in order to survive and thrive in the future.</p><p>In my experience, however, very few higher education leaders are equipped with the tools needed to address these challenges. That is why I find Dr. Ghazwan Hassna’s work so compelling and so important at this moment. At last, a comprehensive model and practical guide that can help leaders assess their current realities and develop strategic pathways for future success. These tools should be embraced by trustees, executive teams, and faculty leaders alike as part of a shared institutional effort.</p><p>Well done, Dr. Hassna. Your work is critical to helping American higher education overcome its current business challenges and continue creating bright futures for our students.”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“Dr. Ghazwan Hassna reframes innovation not as episodic change, but as a disciplined, governed system tied to mission and financial sustainability.”</p>
+          <p class="en-who"><strong>David LeNoir</strong><span>Senior Vice President and Chief Financial Officer, Hawaiʻi Pacific University</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: David LeNoir">Read in full</button>
+          <div class="en-full" hidden><p>“As a relatively new CFO in higher education, I have found this work especially valuable in connecting financial realities with broader institutional strategy. Dr. Ghazwan Hassna reframes innovation not as episodic change, but as a disciplined, governed system tied to mission and financial sustainability. <em>Designing the Future University</em> offers a practical guide for leaders shaping the future of their institutions and is essential reading for presidents, provosts, CFOs, trustees, and senior educational leaders across the board.”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“…he offers a practical and well-structured framework for helping leaders diagnose pressures, rethink institutional models, and move from strategic reflection to governed action.”</p>
+          <p class="en-who"><strong>William “Bill” Rhey, PhD</strong><span>Retired Graduate Dean, University of Tampa; Former Business Dean, Chaminade University, Hawaiʻi Pacific University and Jacksonville University</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: William Bill Rhey, PhD">Read in full</button>
+          <div class="en-full" hidden><p>“<em>Designing the Future University</em> brings a much-needed business model lens to some of the most pressing challenges facing higher education today. Dr. Ghazwan Hassna makes a compelling case that institutional sustainability, innovation, and mission are not separate conversations, but deeply connected leadership responsibilities. Through the Higher Education Business Model Innovation Compass (HEBMIC), he offers a practical and well-structured framework for helping leaders diagnose pressures, rethink institutional models, and move from strategic reflection to governed action. This is a timely and distinctive contribution that will be especially valuable to presidents, provosts, trustees, business deans, and other senior leaders working to strengthen the future of higher education.”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“Dr. Hassna offers a thoughtful and practical framework for navigating institutional change in ways that align innovation with academic mission, shared governance, and long-term sustainability.”</p>
+          <p class="en-who"><strong>Brenda A. Jensen, PhD</strong><span>Acting Provost, Hawaiʻi Pacific University</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: Brenda A. Jensen, PhD">Read in full</button>
+          <div class="en-full" hidden><p>“<em>Designing the Future University</em> speaks directly to some of the most important challenges facing higher ed today. Dr. Hassna offers a thoughtful and practical framework for navigating institutional change in ways that align innovation with academic mission, shared governance, and long-term sustainability. This is a timely contribution for provosts and other academic leaders who prefer to be proactive rather than reactive as they work to shape the future of higher education.”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“…Dr. Hassna offers both a compelling vision and a practical roadmap for navigating the future with clarity, purpose, and confidence. I HIGHLY recommend!”</p>
+          <p class="en-who"><strong>Christine Lanning</strong><span>President, Integrated Security Technologies; Trustee and Alumna, Hawaiʻi Pacific University</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: Christine Lanning">Read in full</button>
+          <div class="en-full" hidden><p>“As both an alumnus and a trustee, I care deeply about the future of higher education and the enduring mission of the institutions that shaped so many of us. The landscape is changing rapidly. Demographic shifts, evolving workforce demands, technological disruption, financial pressures, and changing student expectations are challenging long-held assumptions about how institutions operate and create value.</p><p>What I appreciate about <em>Designing the Future University</em> is that Dr. Ghazwan Hassna does not simply describe these challenges. He offers a practical framework for addressing them. Through the Higher Education Business Model Innovation Compass (HEBMIC), he provides leaders and governing boards with a structured way to think about institutional sustainability, innovation, and mission stewardship. Equally important, he recognizes that meaningful change in higher education must be grounded in shared governance, transparency, and broad stakeholder engagement.</p><p>This book is timely. At a time when higher education is being asked to rethink many of its traditional models, Dr. Hassna offers both a compelling vision and a practical roadmap for navigating the future with clarity, purpose, and confidence. I HIGHLY recommend!”</p></div>
+        </article>
+        <article class="en-card">
+          <p class="en-pull">“By integrating research, practical leadership models, and applied learning resources, he moves beyond theory to provide actionable guidance for institutional transformation.”</p>
+          <p class="en-who"><strong>Jeffrey Blake Rich</strong><span>Vice President and Chief Marketing &amp; Communications Officer, Hawaiʻi Pacific University</span></p>
+          <button class="en-more" type="button" aria-label="Read in full: Jeffrey Blake Rich">Read in full</button>
+          <div class="en-full" hidden><p>“In <em>Designing the Future University</em>, Dr. Ghazwan Hassna delivers a clear and compelling framework for navigating the structural and strategic challenges facing higher education today. By integrating research, practical leadership models, and applied learning resources, he moves beyond theory to provide actionable guidance for institutional transformation. Particularly notable is the work’s integration of the HEBMIC framework, shared governance, and practical leadership tools that help institutions move from insight to governed action. This is an important contribution to the field and a valuable resource for presidents, trustees, provosts, and senior leaders committed to strengthening institutional resilience and long-term relevance.”</p></div>
+        </article>
       </div>
-
-      <div class="endorsement-meta">
-        <div class="endorsement-dots" aria-label="Endorsement navigation"></div>
+      <div class="en-nav" hidden>
+        <button class="en-btn en-prev" type="button" aria-label="Previous quotes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <div class="en-dots"></div>
+        <button class="en-btn en-next" type="button" aria-label="Next quotes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button class="en-btn en-play" type="button" aria-label="Pause automatic switching"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></button>
       </div>
+      <dialog class="en-dialog" aria-label="Full quote">
+        <div class="en-text"></div>
+        <p class="en-who"></p>
+        <form method="dialog"><button class="btn btn-primary">Close</button></form>
+      </dialog>
     </div>
 
     <script>
-      window.addEventListener('DOMContentLoaded', function () {
-        const section = document.getElementById('endorsements');
-        if (!section) return;
+      (function () {
+        const SECONDS = 15; // time each set of quotes stays on screen
 
-        const slides = Array.from(section.querySelectorAll('.endorsement-slide'));
-        const dotsContainer = section.querySelector('.endorsement-dots');
-        const prev = section.querySelector('.endorsement-prev');
-        const next = section.querySelector('.endorsement-next');
+        const root = document.currentScript.previousElementSibling;
+        const $ = function (s) { return root.querySelector(s); };
+        const grid = $('.en-grid'), nav = $('.en-nav'), dots = $('.en-dots'), play = $('.en-play'), dialog = $('.en-dialog');
+        const cards = Array.from(root.querySelectorAll('.en-card'));
+        const tablet = window.matchMedia('(max-width:980px)'), phone = window.matchMedia('(max-width:720px)');
+        let page = 0, per = 3, hovering = false, elapsed = 0;
+        let playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-        if (!slides.length || !dotsContainer || !prev || !next) return;
+        function pages() { return Math.ceil(cards.length / per); }
 
-        let current = 0;
-        let timer = null;
-        const delay = 5000;
-
-        dotsContainer.innerHTML = '';
-
-        const dots = slides.map(function (_, i) {
-          const dot = document.createElement('button');
-          dot.className = 'endorsement-dot';
-          dot.type = 'button';
-          dot.setAttribute('aria-label', 'Show endorsement ' + (i + 1));
-
-          dot.addEventListener('click', function () {
-            showSlide(i);
-            startAuto();
-          });
-
-          dotsContainer.appendChild(dot);
-          return dot;
-        });
-
-        function showSlide(index) {
-          current = (index + slides.length) % slides.length;
-
-          slides.forEach(function (slide, i) {
-            slide.classList.toggle('active', i === current);
-          });
-
-          dots.forEach(function (dot, i) {
-            dot.classList.toggle('active', i === current);
+        function place(n) { // the last set wraps round to the first names, so no gaps appear
+          cards.forEach(function (card, i) {
+            const slot = (i - n * per + cards.length) % cards.length;
+            card.hidden = slot >= per;
+            card.style.order = slot;
           });
         }
-
-        function startAuto() {
-          stopAuto();
-          timer = window.setInterval(function () {
-            showSlide(current + 1);
-          }, delay);
+        function show(n, fade) {
+          page = (n + pages()) % pages();
+          elapsed = 0;
+          place(page);
+          cards.forEach(function (card) {
+            card.classList.remove('en-fade');
+            if (fade && !card.hidden) { void card.offsetWidth; card.classList.add('en-fade'); }
+          });
+          Array.from(dots.children).forEach(function (dot, i) {
+            if (i === page) dot.setAttribute('aria-current', 'true'); else dot.removeAttribute('aria-current');
+          });
         }
-
-        function stopAuto() {
-          if (timer !== null) {
-            window.clearInterval(timer);
-            timer = null;
+        function setPlaying(on) {
+          playing = on;
+          elapsed = 0;
+          play.setAttribute('aria-label', on ? 'Pause automatic switching' : 'Start automatic switching');
+          play.querySelector('path').setAttribute('d', on ? 'M9 6v12M15 6v12' : 'M8 5l11 7-11 7z');
+        }
+        function measure() { // reserve the tallest set's height so the page below never jumps
+          grid.style.minHeight = '';
+          let tallest = 0;
+          for (let i = 0; i < pages(); i++) { place(i); tallest = Math.max(tallest, grid.offsetHeight); }
+          grid.style.minHeight = tallest + 'px';
+          place(page);
+        }
+        function layout() {
+          const first = page * per;
+          per = phone.matches ? 1 : tablet.matches ? 2 : 3;
+          dots.replaceChildren();
+          for (let i = 0; i < pages(); i++) {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.className = 'en-dot';
+            dot.setAttribute('aria-label', 'Show set ' + (i + 1) + ' of ' + pages());
+            dot.addEventListener('click', function () { setPlaying(false); show(i, true); });
+            dots.appendChild(dot);
           }
+          show(Math.floor(first / per), false);
+          measure();
         }
 
-        prev.addEventListener('click', function () {
-          showSlide(current - 1);
-          startAuto();
+        $('.en-prev').addEventListener('click', function () { setPlaying(false); show(page - 1, true); });
+        $('.en-next').addEventListener('click', function () { setPlaying(false); show(page + 1, true); });
+        play.addEventListener('click', function () { setPlaying(!playing); });
+        grid.addEventListener('pointerenter', function (e) { hovering = e.pointerType === 'mouse'; });
+        grid.addEventListener('pointerleave', function () { hovering = false; });
+
+        cards.forEach(function (card) {
+          card.querySelector('.en-more').addEventListener('click', function () {
+            setPlaying(false);
+            dialog.querySelector('.en-text').innerHTML = card.querySelector('.en-full').innerHTML;
+            dialog.querySelector('.en-who').innerHTML = card.querySelector('.en-who').innerHTML;
+            dialog.showModal();
+            dialog.scrollTop = 0;
+          });
         });
+        dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
 
-        next.addEventListener('click', function () {
-          showSlide(current + 1);
-          startAuto();
-        });
+        window.setInterval(function () {
+          if (!playing || hovering || document.hidden || grid.contains(document.activeElement)) return;
+          if (++elapsed >= SECONDS) show(page + 1, true);
+        }, 1000);
 
-        section.addEventListener('mouseenter', stopAuto);
-        section.addEventListener('mouseleave', startAuto);
-
-        showSlide(0);
-        startAuto();
-      });
+        nav.hidden = false;
+        setPlaying(playing);
+        layout();
+        tablet.addEventListener('change', layout);
+        phone.addEventListener('change', layout);
+        window.addEventListener('resize', measure);
+        window.addEventListener('load', measure);
+        if (document.fonts) document.fonts.ready.then(measure);
+      })();
     </script>
   </div>
 </section>
 
+<section class="section white divider-top" id="video">
+  <div class="container video-row">
+    <div class="video-shell"><iframe src="https://www.youtube.com/embed/VXPDXHJLjWQ" title="Featured Conversation" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    <div>
+      <div class="eyebrow">Featured Conversation</div>
+      <h2 class="section-title">From the Digital Library</h2>
+      <p class="section-intro">A featured video conversation introducing the ideas behind the book and the HEBMIC methodology.</p>
+      <a class="btn btn-secondary" href="digital-library.html">View the full Digital Library</a>
+    </div>
+  </div>
+</section>
 
 <section class="section soft divider-top" id="why-this-book"><div class="container"><div class="eyebrow">Why This Matters</div><h2 class="section-title">The eight pressures higher education can no longer ignore</h2><p class="section-intro">Universities are not confronting one isolated disruption. They are facing a cluster of strategic pressures that demand a more disciplined, mission-aligned, and governance-legitimate response.</p><div class="pressure-grid">
 <article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">🏛️</div><h3>Declining Public Trust</h3></div><p>Institutions are being pressed to demonstrate value, legitimacy, outcomes, and stewardship with greater clarity than before.</p></article>
@@ -246,7 +364,56 @@
     </section>
 
   
-<section class="section white section-tight" id="framework"><div class="container"><div class="framework-card"><div class="framework-top"><div class="framework-logo-left"><img src="hebmic-logo.png" alt="HEBMIC logo"></div><div><div class="eyebrow">The Framework</div><h2 class="section-title">HEBMIC: a governed operating system for institutional innovation</h2><p class="section-intro">The Higher Education Business Model Innovation Compass helps institutions diagnose pressures, map the current model, design credible pathways, secure governance approval, and implement with discipline.</p><div class="button-row framework-cta"><a class="btn btn-secondary" href="hebmic.html">Explore HEBMIC</a></div></div></div><div class="steps"><div class="step"><div class="step-num">1</div><h3>Diagnose</h3><p>Clarify pressures, risks, and strategic opportunities.</p></div><div class="step"><div class="step-num">2</div><h3>Map</h3><p>Make the current business model visible and legible.</p></div><div class="step"><div class="step-num">3</div><h3>Design</h3><p>Develop mission-aligned innovation pathways.</p></div><div class="step"><div class="step-num">4</div><h3>Roadmap &amp; Approval</h3><p>Sequence work and secure governance legitimacy.</p></div><div class="step"><div class="step-num">5</div><h3>Implement &amp; Scale</h3><p>Pilot, learn, refine, scale, or sunset initiatives.</p></div></div></div></div></section>
+<section class="section white section-tight" id="framework"><div class="container"><div class="framework-card"><div class="framework-top"><div class="framework-logo-left"><img src="hebmic-logo.png" alt="HEBMIC logo"></div><div><div class="eyebrow">The Framework</div><h2 class="section-title">HEBMIC: a governed operating system for institutional innovation</h2><p class="section-intro">The Higher Education Business Model Innovation Compass helps institutions diagnose pressures, map the current model, design credible pathways, secure governance approval, and implement with discipline.</p><div class="button-row framework-cta"><a class="btn btn-secondary" href="hebmic.html">Explore HEBMIC</a></div></div></div>
+          <div class="hm-model">
+            <ol class="hm-stages">
+              <li>
+                <span class="hm-shape" aria-hidden="true"></span>
+                <div class="hm-arrow">
+                  <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.700 15.700L21 21M6.800 10.800h1.900l1.300-2.600 1.700 4.600 1.200-2h1.300"/></svg></div>
+                  <h3>Diagnose</h3>
+                </div>
+                <p>Clarify pressures, risks, constraints, and strategic opportunities.</p>
+              </li>
+              <li>
+                <span class="hm-shape" aria-hidden="true"></span>
+                <div class="hm-arrow">
+                  <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.500 6l5.500-2.500 6 2.500 5.500-2.500v14.500L15 20.500l-6-2.500-5.500 2.500zM9 3.500V18M15 6v14.500"/></svg></div>
+                  <h3>Map</h3>
+                </div>
+                <p>Make the current institutional business model visible and legible.</p>
+              </li>
+              <li>
+                <span class="hm-shape" aria-hidden="true"></span>
+                <div class="hm-arrow">
+                  <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1-4.500L16.500 4l3.500 3.500L8.500 19zM14 6.500l3.500 3.500"/></svg></div>
+                  <h3>Design</h3>
+                </div>
+                <p>Develop mission-aligned innovation pathways and strategic options.</p>
+              </li>
+              <li>
+                <span class="hm-shape" aria-hidden="true"></span>
+                <div class="hm-arrow">
+                  <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5.500" cy="18.500" r="2"/><path d="M7.500 18.500h7a3.500 3.500 0 0 0 0-7h-5a3.500 3.500 0 0 1 0-7H14"/><path d="M15.500 4.500l1.700 1.700 3.300-3.400"/></svg></div>
+                  <h3>Roadmap &amp; Approval</h3>
+                </div>
+                <p>Sequence the work and secure legitimacy through shared governance and transparency.</p>
+              </li>
+              <li>
+                <span class="hm-shape" aria-hidden="true"></span>
+                <div class="hm-arrow">
+                  <div class="hm-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8.500M15.500 6.500H21V12"/></svg></div>
+                  <h3>Implement &amp; Scale</h3>
+                </div>
+                <p>Move from aspiration to pilots, evaluation, learning, scaling, or responsible sunset decisions.</p>
+              </li>
+            </ol>
+            <div class="hm-base">
+              <div class="hm-base-title"><strong>Shared Governance</strong><span>The engine across all five stages</span></div>
+              <p class="hm-note">Legitimacy, participation, transparency, consultation, and decision clarity are part of how the framework works.</p>
+            </div>
+          </div>
+</div></div></section>
 <section class="section tinted divider-top" id="institutional-health">
   <div class="container">
     <div class="eyebrow">Institutional Health &amp; Change Readiness</div>
@@ -260,10 +427,8 @@
   </div>
 </section>
 
-<section class="section soft" id="core-thesis"><div class="container"><div class="book-thesis-grid home-book-thesis-grid"><article class="panel book-panel"><div class="eyebrow">The Book</div><h3>Designing the Future University</h3><p><em>Designing the Future University: Rethinking the Higher Education Business Model</em> is a forthcoming book that introduces the core ideas behind this platform. Written for presidents, provosts, trustees, deans, faculty leaders, and senior administrators, it offers a practical and strategic approach to business model innovation, shared governance, and institutional transformation.</p><div class="button-row compact-row"><a class="btn btn-primary" href="book.html">Explore The Book</a><a class="btn btn-secondary" href="digital-library.html">Podcast & Library</a></div></article><article class="panel thesis-panel manifesto-panel"><div class="eyebrow">Core Thesis</div><div class="manifesto-lines"><div class="manifesto-line">Innovation is not an event. It is a <strong>system</strong>.</div><div class="manifesto-line">Shared governance is not a barrier. It is the <strong>engine</strong>.</div><div class="manifesto-line">Business model redesign is not a threat to mission. It is how <strong>mission endures</strong>.</div></div></article></div></div></section>
+<section class="section soft" id="core-thesis"><div class="container"><div class="book-thesis-grid home-book-thesis-grid"><article class="panel book-panel"><div class="eyebrow">The Book</div><h3>Designing the Future University</h3><p><em>Designing the Future University: Rethinking the Higher Education Business Model</em> is a forthcoming book that introduces the core ideas behind this platform. Written for presidents, provosts, trustees, deans, faculty leaders, and senior administrators, it offers a practical and strategic approach to business model innovation, shared governance, and institutional transformation.</p><div class="button-row compact-row"><a class="btn btn-primary" href="book.html">Explore The Book</a><a class="btn btn-secondary" href="digital-library.html">Digital Library</a></div></article><article class="panel thesis-panel manifesto-panel"><div class="eyebrow">Core Thesis</div><div class="manifesto-lines"><div class="manifesto-line">Innovation is not an event. It is a <strong>system</strong>.</div><div class="manifesto-line">Shared governance is not a barrier. It is the <strong>engine</strong>.</div><div class="manifesto-line">Business model redesign is not a threat to mission. It is how <strong>mission endures</strong>.</div></div></article></div></div></section>
 <section class="section tinted audience-section" id="readership"><div class="container"><div class="eyebrow">Who This Book Is For</div><h2 class="section-title">Built for leaders responsible for the future of the university</h2><p class="section-intro">Designed for decision-makers who must connect mission, governance, strategy, finance, enrollment, and innovation into a coherent institutional response.</p><div class="audience-layout"><article class="audience-column"><div class="audience-head"><div class="audience-icon" aria-hidden="true">🎓</div><h3>Executive Leadership</h3></div><ul><li>Presidents</li><li>Provosts</li><li>Cabinet-level leaders</li><li>Trustees and governing boards</li></ul></article><article class="audience-column"><div class="audience-head"><div class="audience-icon" aria-hidden="true">🏛️</div><h3>Academic Leadership</h3></div><ul><li>Deans and associate deans</li><li>Faculty leaders engaged in shared governance</li><li>Program and academic affairs leaders</li><li>Institutional change champions</li></ul></article><article class="audience-column"><div class="audience-head"><div class="audience-icon" aria-hidden="true">📈</div><h3>Strategic Functions</h3></div><ul><li>Strategy and innovation leaders</li><li>Finance and budget leaders</li><li>Enrollment and student success leaders</li><li>Administrators shaping institutional design</li></ul></article></div></div></section>
-
-<section class="section white" id="video"><div class="container"><div class="eyebrow">Featured Conversation</div><h2 class="section-title">From the Digital Library</h2><p class="section-intro">A featured video conversation introducing the ideas behind the book and the HEBMIC methodology.</p><div class="video-shell"><iframe src="https://www.youtube.com/embed/VXPDXHJLjWQ" title="Featured Conversation" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="button-row"><a class="btn btn-secondary" href="digital-library.html">View the full Digital Library</a></div></div></section>
 <section class="section blue-tint" id="contact">
   <div class="container grid-2">
     <div class="info-card">
@@ -274,7 +439,7 @@
           <h2 class="section-title" style="font-size:2rem;margin-top:0">Dr. Ghazwan Hassna</h2>
         </div>
         <div class="author-body">
-          <p class="muted">Higher education strategist, author, faculty governance leader, and creator of the HEBMIC methodology.</p>
+          <p class="muted">Associate Professor, strategist, higher education and faculty governance leader, author, and creator of the HEBMIC methodology.</p>
 
       <p>Dr. Hassna’s work is shaped by years of elected faculty governance leadership inside higher education and earlier work in national digital strategy, digital transformation, and administrative reform. His graduate training in organizational change and development, together with his experience in business analytics and faculty satisfaction measurement, further informs HEBMIC’s focus on institutional strategy, organizational health, shared governance, and long-term sustainability.</p>
 
@@ -307,7 +472,6 @@
 </div>
 </section>
 
-<section class="section white"><div class="container contact-block"><div class="eyebrow">Contact</div><h2 class="section-title">Connect with the author</h2><p class="section-intro">For speaking, collaboration, academic conversations, or inquiries related to the book, HEBMIC, the Digital Library, HEBMIC AI, or Institutional Health, please feel free to reach out.</p><div class="contact-actions"><a class="btn btn-primary" href="mailto:contact@hebmic.org">Contact Dr. Hassna</a></div></div></section>
-<section class="section soft"><div class="container" style="text-align:center"><div class="eyebrow">Next Step</div><h2 class="section-title">Continue exploring the platform</h2><p class="section-intro" style="margin-left:auto;margin-right:auto">Discover the growing library of conversations and companion resources connected to the book and methodology.</p><div class="button-row" style="justify-content:center"><a class="btn btn-primary" href="digital-library.html">Explore the Digital Library</a></div></div></section>
+<section class="section white"><div class="container contact-block"><div class="eyebrow">Contact</div><h2 class="section-title">Connect with the author</h2><p class="section-intro">For speaking, collaboration, academic conversations, or inquiries related to the book, HEBMIC, the Digital Library, HEBMIC AI, or Institutional Health, please feel free to reach out.</p><div class="contact-actions"><a class="btn btn-primary" href="mailto:contact@hebmic.org">Contact Dr. Hassna</a><a class="btn btn-secondary" href="digital-library.html">Explore the Digital Library</a></div></div></section>
 </main>
-<footer class="footer"><div class="container">© 2026 Dr. Ghazwan Hassna. For inquiries, contact <a class="contact-link" href="mailto:contact@hebmic.org">contact@hebmic.org</a>.</div></footer></body></html>
+<footer class="footer"><div class="container">© 2027 Dr. Ghazwan Hassna. For inquiries, contact <a class="contact-link" href="mailto:contact@hebmic.org">contact@hebmic.org</a>.</div></footer></body></html>
