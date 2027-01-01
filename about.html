@@ -22,27 +22,27 @@
     .hm-top img{width:180px;height:auto}
     .hm-card .section-intro{margin:0;max-width:none}
     .hm-belief{margin:14px 0 0;color:var(--navy);font-weight:600}
-    .hm-model{margin:34px 0 30px;padding:24px;border-radius:20px;background:var(--surface-alt);border:1px solid var(--line)}
+    .hm-model{--hm-arrow:#1d4a6b;--hm-text:#fff;--hm-icon:#e6c987;--hm-base:#5c7948;--hm-edge:#5c7948;--hm-base-text:#fff;margin:32px 0 30px;padding:30px 0 0;border-top:1px solid var(--line)}
     .hm-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;margin:0;padding:0}
-    .hm-arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;height:112px;margin-right:-14px;padding:0 24px 0 32px;background:var(--navy);color:#fff;text-align:center;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%,20px 50%)}
-    .hm-stages li:first-child .hm-arrow{padding-left:14px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%);border-radius:14px 0 0 14px}
+    .hm-stages li{display:flex;flex-direction:column}
+    .hm-stages p{order:-1;flex:1;display:flex;align-items:flex-end;justify-content:center;margin:0 0 14px;padding:0 10px 0 22px;font-size:.9rem;line-height:1.5;color:var(--muted);text-align:center}
+    .hm-stages li:first-child p{padding-left:4px}
+    .hm-arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;height:108px;margin-right:-15px;padding:0 24px 0 32px;background:var(--hm-arrow);color:var(--hm-text);text-align:center;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%,20px 50%)}
+    .hm-stages li:first-child .hm-arrow{padding-left:14px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%);border-radius:14px 0 0 0}
     .hm-stages li:last-child .hm-arrow{margin-right:0}
-    .hm-stages li:nth-child(even) .hm-arrow{background:#2f466d}
-    .hm-arrow svg{display:block;width:28px;height:28px;fill:none;stroke:#e3c878;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-    .hm-arrow h3{margin:0;font-size:1rem;line-height:1.25;color:#fff}
-    .hm-stages p{margin:16px 0 20px;padding:0 12px 0 20px;font-size:.9rem;line-height:1.5;color:var(--muted);text-align:center}
-    .hm-stages li:first-child p{padding-left:6px}
-    .hm-base{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:4px 14px;padding:16px 20px;border-radius:14px;background:var(--gold-soft);border:1px solid #dccb95;color:var(--navy);text-align:center}
+    .hm-arrow svg{display:block;width:28px;height:28px;fill:none;stroke:var(--hm-icon);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .hm-arrow h3{margin:0;font-size:1rem;line-height:1.25;color:inherit}
+    .hm-base{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-top:6px;padding:16px 20px;border-radius:0 0 14px 14px;background:var(--hm-base);border:1px solid var(--hm-edge);color:var(--hm-base-text);text-align:center}
     .hm-base strong{font-family:'Playfair Display',Georgia,serif;font-size:1.25rem}
     .hm-foot{display:flex;justify-content:space-between;align-items:center;gap:40px}
     .hm-foot .btn{flex:none}
     @media(max-width:980px){
       .hm-stages{grid-template-columns:minmax(0,1fr)}
       .hm-arrow,.hm-stages li:first-child .hm-arrow{flex-direction:row;gap:12px;height:64px;margin:0;padding:0 16px 10px;border-radius:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),50% 100%,0 calc(100% - 12px))}
-      .hm-stages p,.hm-stages li:first-child p{margin:8px 0 16px;padding:0 10px}
+      .hm-stages p,.hm-stages li:first-child p{order:0;margin:8px 0 16px;padding:0 10px}.hm-base{border-radius:12px}
       .hm-foot{flex-direction:column;align-items:flex-start;gap:20px}
     }
-    @media(max-width:720px){.hm-card{padding:26px 18px}.hm-top{grid-template-columns:minmax(0,1fr);gap:22px}.hm-top img{width:130px}.hm-model{padding:14px}.hm-foot .btn{width:100%}}
+    @media(max-width:720px){.hm-card{padding:26px 18px}.hm-top{grid-template-columns:minmax(0,1fr);gap:22px}.hm-top img{width:130px}.hm-foot .btn{width:100%}}
   </style>
 </head>
 
