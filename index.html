@@ -23,15 +23,26 @@
 </script>
 
 <style>
-    /* Introduction tagline, audience summary and HEBMIC AI line */
+    /* Introduction tagline, HEBMIC AI line */
     .hero .hero-tag{margin:0 0 14px;max-width:24em;font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.35;font-weight:600;color:#8b6a12;text-wrap:balance}
-    .who-list{margin:4px 0 0}
-    .who-list div{padding:13px 0;border-top:1px solid rgba(183,149,42,.22)}
-    .who-list dt{font-weight:600;color:var(--navy)}
-    .who-list dd{margin:2px 0 0;color:var(--muted);font-size:.97rem}
     .ai-line{margin:24px 0 0;text-align:center;color:var(--muted)}
     .ai-line strong{color:var(--navy)}
     .ai-line a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+    /* Closing invitation */
+    main > section#next-step{background:linear-gradient(120deg,var(--navy),var(--navy-2)) !important;text-align:center}
+    #next-step .section-title{color:#fff}
+    #next-step p{margin:0;font-size:1.1rem;color:#e1e8f1}
+    #next-step .button-row{justify-content:center}
+    #next-step .btn{border-color:#fff}
+    #next-step .btn-primary{background:#fff;color:var(--navy)}
+    #next-step .btn-primary:hover{background:#e6ecf4}
+    #next-step .btn-secondary{border-color:#8fa0b9;background:transparent;color:#fff}
+    #next-step .btn-secondary:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+    #next-step .btn:focus-visible{outline:2px solid #e9c766;outline-offset:3px}
+
+    /* Line icons in the pressure and audience cards */
+    .pressure-icon svg,.audience-icon svg{display:block;width:34px;height:34px;fill:var(--navy)}
 
     /* Video beside its introduction */
     .video-row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center}
@@ -72,7 +83,6 @@
     .hm-base-title{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
     .hm-model .hm-note{margin:7px 0 0;font-size:.95rem;line-height:1.5;color:var(--ink,#253142)}
     .hm-base strong{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;line-height:1.2}
-
 
     /* Tablet and phone: stages stack and the base runs beside them */
     @media(max-width:1100px){
@@ -332,14 +342,14 @@
 </section>
 
 <section class="section soft divider-top" id="why-this-book"><div class="container"><div class="eyebrow">Why This Matters</div><h2 class="section-title">The eight pressures higher education can no longer ignore</h2><p class="section-intro">Universities are not confronting one isolated disruption. They are facing a cluster of strategic pressures that demand a more disciplined, mission-aligned, and governance-legitimate response.</p><div class="pressure-grid">
-<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">🏛️</div><h3>Declining Public Trust</h3></div><p>Institutions are being pressed to demonstrate value, legitimacy, outcomes, and stewardship with greater clarity than before.</p></article>
-<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">🎯</div><h3>Changing Employer Expectations</h3></div><p>Employers increasingly expect applied capability, adaptability, and stronger alignment between learning and workforce relevance.</p></article>
-<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">🤖</div><h3>Technological Innovation and AI</h3></div><p>Digital acceleration and AI are reshaping teaching, operations, competition, and the capabilities institutions must now build.</p></article>
-<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">💸</div><h3>Rising Costs and Student Debt</h3></div><p>Affordability pressures are intensifying scrutiny of the cost structure, the value proposition, and long-term sustainability.</p></article>
-<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">🌐</div><h3>Alternative Providers and Competition</h3></div><p>New entrants are expanding options for learners and changing the competitive terrain universities can no longer ignore.</p></article>
-<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">⚖️</div><h3>Federal Policy and Regulatory Burden</h3></div><p>Policy shifts, compliance complexity, and accreditation pressures shape what can change and how institutional change proceeds.</p></article>
-<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">📊</div><h3>Financial Sustainability Concerns</h3></div><p>Structural revenue pressure makes business model questions unavoidable for institutions seeking resilience and mission continuity.</p></article>
-<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true">📉</div><h3>Demographic and Enrollment Shifts</h3></div><p>Traditional pipelines are changing, forcing institutions to rethink demand assumptions, program mix, and growth pathways.</p></article>
+<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M505.91-341.01q10.72-10.83 10.72-25.91t-10.72-25.92Q495.2-403.67 480-403.67t-25.91 10.83q-10.72 10.84-10.72 25.91 0 15.08 10.72 25.92 10.71 10.84 25.91 10.84t25.91-10.84Zm-57.34-124.6h62.86v-211.06h-62.86v211.06Zm31.41 390.83q-142.59-35.67-234.27-164.87-91.69-129.2-91.69-283.27v-242.26L480-887.22l326.22 122.05V-523q0 154.1-91.82 283.32-91.82 129.23-234.42 164.9Zm.02-70.13q113.8-39.2 185.83-143.62 72.02-104.43 72.02-234.4v-194.4L480-814.61l-257.85 97.4v194.17q0 130.08 72.02 234.51Q366.2-184.11 480-144.91Zm0-334.85Z"/></svg></div><h3>Declining Public Trust</h3></div><p>Institutions are being pressed to demonstrate value, legitimacy, outcomes, and stewardship with greater clarity than before.</p></article>
+<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M142.15-114.02q-27.6 0-47.86-20.27-20.27-20.26-20.27-47.86v-472.83q0-27.7 20.27-48.03 20.26-20.34 47.86-20.34H314.5v-100q0-27.35 20.27-47.74 20.26-20.39 47.86-20.39h194.74q27.6 0 47.86 20.39 20.27 20.39 20.27 47.74v100h172.35q27.7 0 48.03 20.34 20.34 20.33 20.34 48.03v472.83q0 27.6-20.34 47.86-20.33 20.27-48.03 20.27h-675.7Zm0-68.13h675.7v-472.83h-675.7v472.83Zm240.48-541.2h194.74v-100H382.63v100Zm-240.48 541.2v-472.83 472.83Z"/></svg></div><h3>Changing Employer Expectations</h3></div><p>Employers increasingly expect applied capability, adaptability, and stronger alignment between learning and workforce relevance.</p></article>
+<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M377-377v-205h205v205H377Zm60-60h85v-85h-85v85Zm-81.07 325.85v-82.87h-93.78q-27.6 0-47.86-20.27-20.27-20.26-20.27-47.86v-93.78h-82.87v-62.71h82.87v-126.72h-82.87v-62.71h82.87v-93.78q0-27.7 20.27-48.03 20.26-20.34 47.86-20.34h93.78v-78.63h62.71v78.63h126.72v-78.63h62.71v78.63h93.78q27.7 0 48.03 20.34 20.34 20.33 20.34 48.03v93.78h78.63v62.71h-78.63v126.72h78.63v62.71h-78.63v93.78q0 27.6-20.34 47.86-20.33 20.27-48.03 20.27h-93.78v82.87h-62.71v-82.87H418.64v82.87h-62.71Zm345.92-151v-439.7h-439.7v439.7h439.7ZM480-480Z"/></svg></div><h3>Technological Innovation and AI</h3></div><p>Digital acceleration and AI are reshaping teaching, operations, competition, and the capabilities institutions must now build.</p></article>
+<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M542.63-425.5q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35ZM228.37-280q-28.33 0-48.35-20.02Q160-320.04 160-348.37v-394.26q0-28.2 20.02-48.29Q200.04-811 228.37-811h629q28.1 0 48.12 20.08 20.01 20.09 20.01 48.29v394.26q0 28.33-20.01 48.35Q885.47-280 857.37-280h-629Zm97.13-65.5H760q0-42 29-71t71-29v-200q-42 0-71-29.12t-29-70.88H325.5q0 41.76-29 70.88-29 29.12-71 29.12v200q42 0 71 29t29 71Zm474.5 191H102.63q-28.1 0-48.12-20.01-20.01-20.02-20.01-48.12V-680h68.13v457.37H800v68.13Zm-574.5-191v-400 400Z"/></svg></div><h3>Rising Costs and Student Debt</h3></div><p>Affordability pressures are intensifying scrutiny of the cost structure, the value proposition, and long-term sustainability.</p></article>
+<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M445.93-74.02v-194.26q0-46.81-15.04-78.64-15.04-31.84-49-65.56l48.74-48.74q12.04 10.52 26.07 28.81 14.02 18.28 23.3 33.08 16.52-24.8 32.54-43.56 16.03-18.76 31.5-31.76 60.87-47.48 86.13-114.46 25.26-66.98 19.03-167.32l-90 90-47.74-47.74L683.5-886.22l172.04 172.05-47.74 47.74-90-90q4.29 121.45-24.62 194.43-28.9 72.98-103.88 139.8-45.91 41.2-60.57 74.8-14.66 33.6-14.66 79.12v194.26h-68.14ZM248.67-627.87q-4-17.52-6.74-52.14-2.73-34.62-.73-75.42l-88.77 89-47.97-47.74L276.5-886.22l171.8 172.05-47.73 47.74-89.77-90q-2.23 36.56-1.23 64.34 1 27.79 5.23 48.07l-66.13 16.15Zm87.83 171.96q-17.96-18.48-38.93-47.86-20.98-29.38-32.22-62.47l68.08-17.39q8.53 22.85 23.17 44.65 14.64 21.81 27.4 35.33l-47.5 47.74Z"/></svg></div><h3>Alternative Providers and Competition</h3></div><p>New entrants are expanding options for learners and changing the competitive terrain universities can no longer ignore.</p></article>
+<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M151.39-109v-62.87h488.37V-109H151.39Zm226.78-212L150.43-548.74l75.74-77.74 229.74 227.74L378.17-321Zm261.66-261.89L412.09-812.63l77.74-75.74L717.8-660.63l-77.97 77.74ZM838-152.83 296.26-694.57 344-742.54l541.74 541.97L838-152.83Z"/></svg></div><h3>Federal Policy and Regulatory Burden</h3></div><p>Policy shifts, compliance complexity, and accreditation pressures shape what can change and how institutional change proceeds.</p></article>
+<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M671.01-526q12.82-12.7 12.82-31.37t-12.79-31.37q-12.79-12.69-31.37-12.69-18.58 0-31.4 12.69-12.81 12.7-12.81 31.37T608.24-526q12.79 12.7 31.37 12.7 18.59 0 31.4-12.7Zm-358.9-85.15h207.65v-65.74H312.11v65.74ZM170.43-114.02q-34.47-115.44-67.95-230.38Q69-459.34 69-580q0-94.39 65.77-160.3 65.77-65.92 160.23-65.92h205.96q29.78-38 72.11-59t90.76-21q27.31 0 46.64 19.22 19.33 19.21 19.33 46.52 0 6.48-1.5 12.72t-3.5 11.72q-3.76 10.28-7.02 21.02t-5.26 22.11l86.7 86.69H891v289.76l-115.39 37.24-67.24 225.2H478.09v-80h-77.37v80H170.43Zm51.28-68.13h112.07v-80h211v80h112.13l62.91-209.73 102.81-34.55v-171.42h-52l-128-128q1-24.76 6.38-48.26 5.38-23.5 11.62-47.5-37.76 10.24-71.16 29.81t-51.88 53.95H294.98q-65.63 0-111.74 46.11T137.13-580q0 102.69 28.76 200.63t55.82 197.22ZM480-502Z"/></svg></div><h3>Financial Sustainability Concerns</h3></div><p>Structural revenue pressure makes business model questions unavoidable for institutions seeking resilience and mission continuity.</p></article>
+<article class="pressure-card"><div class="pressure-head"><div class="pressure-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M647.02-234.74v-68.13h124.85L539.96-535.26l-167 167L74.02-666.2l48.74-48.73 249.2 249.19 167-167 279.89 280.13V-473.7h67.37v238.96h-239.2Z"/></svg></div><h3>Demographic and Enrollment Shifts</h3></div><p>Traditional pipelines are changing, forcing institutions to rethink demand assumptions, program mix, and growth pathways.</p></article>
 </div></div></section>
 
     <section class="section tinted section-tight">
@@ -438,26 +448,18 @@
   </div>
 </section>
 
-<section class="section soft" id="the-book">
-  <div class="container book-thesis-grid home-book-thesis-grid">
-    <article class="panel book-panel">
-      <div class="eyebrow">The Book</div>
-      <h3>Designing the Future University</h3>
-      <p><em>Designing the Future University: Rethinking the Higher Education Business Model</em> is a forthcoming book that introduces the core ideas behind this platform. It offers a practical and strategic approach to business model innovation, shared governance, and institutional transformation.</p>
-      <div class="button-row compact-row"><a class="btn btn-primary" href="book.html">Explore The Book</a></div>
-    </article>
-    <article class="panel thesis-panel">
-      <div class="eyebrow">Who It Is For</div>
-      <h3>Leaders responsible for the future of the university</h3>
-      <dl class="who-list">
-        <div><dt>Executive leadership</dt><dd>Presidents, provosts, cabinet-level leaders, and trustees</dd></div>
-        <div><dt>Academic leadership</dt><dd>Deans, faculty governance leaders, and academic affairs leaders</dd></div>
-        <div><dt>Strategic functions</dt><dd>Strategy, finance, enrollment, and student success leaders</dd></div>
-      </dl>
-    </article>
+<section class="section tinted audience-section" id="readership"><div class="container"><div class="eyebrow">Who This Book Is For</div><h2 class="section-title">Built for leaders responsible for the future of the university</h2><p class="section-intro">Designed for decision-makers who must connect mission, governance, strategy, finance, enrollment, and innovation into a coherent institutional response.</p><div class="audience-layout"><article class="audience-column"><div class="audience-head"><div class="audience-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M206.5-239.09v-339H272v339h-65.5Zm244.87 0v-339h65.26v339h-65.26ZM74.02-116.46v-68.13h812.2v68.13H74.02ZM688-239.09v-339h65.5v339H688ZM74.02-632.59v-63.04L480-926.5l406.22 230.87v63.04H74.02Zm149.31-68.37h513.34-513.34Zm0 0h513.34L480-848.17 223.33-700.96Z"/></svg></div><h3>Executive Leadership</h3></div><ul><li>Presidents</li><li>Provosts</li><li>Cabinet-level leaders</li><li>Trustees and governing boards</li></ul></article><article class="audience-column"><div class="audience-head"><div class="audience-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M479-117.61 186.61-277.57v-240L34.74-600 479-842.63 925.26-600v319.63h-65.5v-281.52l-88.13 44.32v240L479-117.61Zm0-313.98L787.3-600 479-765.41 172.7-600 479-431.59Zm0 239.76 226.89-125.32v-161.31L479-357.37 252.11-480.46v163.31L479-191.83Zm1-239.76Zm-1 76.39Zm0 0Z"/></svg></div><h3>Academic Leadership</h3></div><ul><li>Deans and associate deans</li><li>Faculty leaders engaged in shared governance</li><li>Program and academic affairs leaders</li><li>Institutional change champions</li></ul></article><article class="audience-column"><div class="audience-head"><div class="audience-icon" aria-hidden="true"><svg viewBox="0 -960 960 960"><path d="M115.93-115.93v-81.74l67.42-67.42v149.16h-67.42Zm165.24 0v-241.98l67.42-67.42v309.4h-67.42Zm165.24 0v-309.4l67.42 68.18v241.22h-67.42Zm165.24 0v-241.7l67.42-67.17v308.87h-67.42Zm165.24 0v-402.7l67.18-67.17v469.87h-67.18ZM115.93-347.39v-96.72L400-726.17l160 160 284.07-285.07v96.48L560-469.46l-160-160-284.07 282.07Z"/></svg></div><h3>Strategic Functions</h3></div><ul><li>Strategy and innovation leaders</li><li>Finance and budget leaders</li><li>Enrollment and student success leaders</li><li>Administrators shaping institutional design</li></ul></article></div></div></section>
+
+<section class="section" id="next-step">
+  <div class="container">
+    <h2 class="section-title">Where is your institution today?</h2>
+    <p>Start with the book, explore the framework, or talk with us about your campus.</p>
+    <div class="button-row">
+      <a class="btn btn-primary" href="services.html">Start a Conversation</a>
+      <a class="btn btn-secondary" href="book.html">Explore The Book</a>
+      <a class="btn btn-secondary" href="hebmic.html">Explore HEBMIC</a>
+    </div>
   </div>
 </section>
-
-<section class="section white" id="contact"><div class="container contact-block"><div class="eyebrow">Contact</div><h2 class="section-title">Connect with the author</h2><p class="section-intro">Dr. Ghazwan Hassna is an associate professor, strategist, higher education and faculty governance leader, and creator of the HEBMIC methodology. For speaking, collaboration, academic conversations, or institutional engagements, please feel free to reach out.</p><div class="contact-actions"><a class="btn btn-primary" href="mailto:contact@hebmic.org">Contact Dr. Hassna</a><a class="btn btn-secondary" href="about.html">About Dr. Hassna</a></div></div></section>
 </main>
 <footer class="footer"><div class="container">© 2027 Dr. Ghazwan Hassna. For inquiries, contact <a class="contact-link" href="mailto:contact@hebmic.org">contact@hebmic.org</a>.</div></footer></body></html>
