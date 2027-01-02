@@ -37,7 +37,13 @@
     /* Page title: same serif heading font as the other pages */
     .page-hero h1{margin:0 0 16px;font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.1rem,3.5vw,3.1rem);line-height:1.14;color:var(--navy)}
     .hm-link{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px}
-    #principles{scroll-margin-top:90px}
+    #principles,#methodology{scroll-margin-top:90px}
+    #why-hebmic .pressure-icon{color:var(--navy)}
+    #why-hebmic .material-symbols-outlined{font-size:34px}
+    #approach .section-intro{max-width:900px}
+    .ai-row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:40px;align-items:center}
+    .ai-row img{width:190px;height:auto}
+    @media(max-width:720px){.ai-row{grid-template-columns:minmax(0,1fr);gap:22px}.ai-row img{width:150px}}
 
     /* Video beside its introduction */
     main > section.hebmic-video-section#video{background:#fff !important;padding-bottom:64px !important}
@@ -109,16 +115,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html">Designing the Future University</a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="book.html">The Book</a>
-      <a class="active" aria-current="page" href="hebmic.html">HEBMIC</a>
-      <a href="digital-library.html">Digital Library</a>
-      <a href="hebmic-ai.html">HEBMIC AI</a>
-      <a href="institutional-health.html">Institutional Health</a>
-      <a href="about.html">About</a>
-      <a href="services.html">Services &amp; Contact</a>
-    </nav>
+    <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="book.html">The Book</a><a class="active" aria-current="page" href="hebmic.html">HEBMIC</a><a href="institutional-health.html">Institutional Health</a><a href="digital-library.html">Digital Library</a><a href="about.html">About</a><a href="services.html">Services &amp; Contact</a></nav>
   </div>
 </header>
 <script>
@@ -144,8 +141,8 @@
         <h1>The Higher Education Business Model Innovation Compass</h1>
         <p class="lead">HEBMIC is a governed operating system for helping colleges and universities diagnose pressure, map the current model, design credible pathways, secure legitimate approval, and implement innovation with discipline.</p>
         <div class="button-row">
-          <a class="btn btn-primary" href="book.html">See the book</a>
-          <a class="btn btn-secondary" href="hebmic-ai.html">HEBMIC AI</a>
+          <a class="btn btn-primary" href="#methodology">See the five stages</a>
+          <a class="btn btn-secondary" href="book.html">See the book</a>
         </div>
       </div>
       <div class="framework-logo-left">
@@ -379,8 +376,55 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="container content-grid">
+  <section class="section" id="why-hebmic">
+    <div class="container">
+      <div class="eyebrow">Why HEBMIC Was Created</div>
+      <h2 class="section-title">Higher education needs a clearer way to talk about its business model</h2>
+
+      <p class="section-intro">Higher education does not lack mission statements, strategic plans, committees, task forces, or aspirational language. What many institutions lack is a disciplined way to connect mission, value creation, financial reality, academic structure, stakeholder trust, governance, and operational execution.</p>
+
+      <div class="pressure-grid">
+        <article class="pressure-card">
+          <div class="pressure-head">
+            <div class="pressure-icon" aria-hidden="true"><span class="material-symbols-outlined">target</span></div>
+            <h3>Clarify Value</h3>
+          </div>
+          <p>HEBMIC helps leaders examine how their institutions create value for students, faculty, staff, employers, communities, and society.</p>
+        </article>
+
+        <article class="pressure-card">
+          <div class="pressure-head">
+            <div class="pressure-icon" aria-hidden="true"><span class="material-symbols-outlined">monitoring</span></div>
+            <h3>Diagnose Stress</h3>
+          </div>
+          <p>The methodology helps institutions identify where their current business model is under pressure and which assumptions are no longer sustainable.</p>
+        </article>
+
+        <article class="pressure-card">
+          <div class="pressure-head">
+            <div class="pressure-icon" aria-hidden="true"><span class="material-symbols-outlined">account_balance</span></div>
+            <h3>Protect Mission</h3>
+          </div>
+          <p>HEBMIC does not reduce education to a commercial transaction. It helps institutions understand their operating realities so they can protect and sustain their mission.</p>
+        </article>
+
+        <article class="pressure-card">
+          <div class="pressure-head">
+            <div class="pressure-icon" aria-hidden="true"><span class="material-symbols-outlined">handshake</span></div>
+            <h3>Build Legitimacy</h3>
+          </div>
+          <p>The framework recognizes that meaningful change in higher education requires shared governance, transparency, stakeholder trust, and accountable implementation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="approach">
+    <div class="container">
+      <div class="eyebrow">The Approach</div>
+      <h2 class="section-title">A practical framework for institutional responsibility</h2>
+      <p class="section-intro">HEBMIC is not presented as a universal solution or a promise of easy transformation. It is a structured methodology for helping leaders ask better questions, clarify tradeoffs, diagnose institutional realities, and design more coherent paths forward.</p>
+      <div class="content-grid">
       <article class="panel">
         <div class="eyebrow">What It Is</div>
         <h3>How the framework is built</h3>
@@ -391,6 +435,7 @@
         <h3>From fragmented efforts to governed innovation</h3>
         <p>The framework addresses three recurring failures in the sector: business model blindness, governance misunderstood as delay, and innovation pursued without a system. HEBMIC provides a common language and sequence for working through all three.</p>
       </article>
+      </div>
     </div>
   </section>
 
@@ -452,19 +497,6 @@
 
   </section>
 
-  <section class="section tinted divider-top" id="engine-of-change">
-    <div class="container">
-      <div class="eyebrow">System G &bull; Institutional Health</div>
-      <h2 class="section-title">Activate your engine of change.</h2>
-      <p class="section-intro">Shared governance is not a barrier. It is the engine. Activating that engine requires understanding the faculty experience, institutional culture, leadership dynamics, and organizational readiness for transformation.</p>
-      <div class="content-grid">
-        <article class="panel"><div class="eyebrow">HEBMIC</div><h3>Design the change.</h3><p>Develop mission-aligned business model innovation pathways through a structured, governance-legitimate methodology.</p></article>
-        <article class="panel"><div class="eyebrow">Institutional Health</div><h3>Enable the change.</h3><p>Use faculty satisfaction measurement, organizational diagnostics, change readiness assessment, and shared governance development to inform and support institutional transformation.</p></article>
-      </div>
-      <div class="button-row"><a class="btn btn-primary" href="institutional-health.html">Explore Institutional Health</a></div>
-    </div>
-  </section>
-
   <section class="section divider-top hebmic-principles-section" id="principles">
     <div class="container">
       <div class="eyebrow">Design Principles</div>
@@ -524,16 +556,28 @@
 
   </section>
 
-  <section class="section divider-top" id="contact">
-    <div class="container">
-      <div class="eyebrow">Explore Further</div>
-      <h2 class="section-title">Continue through the broader platform</h2>
-      <div class="button-row">
-        <a class="btn btn-primary" href="digital-library.html">Digital Library</a>
-        <a class="btn btn-secondary" href="hebmic-ai.html">HEBMIC AI</a>
-        <a class="btn btn-secondary" href="institutional-health.html">Explore Institutional Health</a>
-        <a class="btn btn-secondary" href="services.html">Services &amp; Contact</a>
+  <section class="section divider-top" id="hebmic-ai">
+    <div class="container ai-row">
+      <img src="HEBMIC_AI.png" alt="HEBMIC AI logo">
+      <div>
+        <div class="eyebrow">Coming Next</div>
+        <h2 class="section-title">HEBMIC AI</h2>
+        <p class="section-intro">An interactive AI companion for exploring the HEBMIC methodology, thinking through institutional challenges, and translating the framework into practical strategic conversations.</p>
+        <a class="btn btn-secondary" href="hebmic-ai.html">Learn more</a>
       </div>
+    </div>
+  </section>
+
+  <section class="section tinted divider-top" id="engine-of-change">
+    <div class="container">
+      <div class="eyebrow">System G &bull; Institutional Health</div>
+      <h2 class="section-title">Activate your engine of change.</h2>
+      <p class="section-intro">Shared governance is not a barrier. It is the engine. Activating that engine requires understanding the faculty experience, institutional culture, leadership dynamics, and organizational readiness for transformation.</p>
+      <div class="content-grid">
+        <article class="panel"><div class="eyebrow">HEBMIC</div><h3>Design the change.</h3><p>Develop mission-aligned business model innovation pathways through a structured, governance-legitimate methodology.</p></article>
+        <article class="panel"><div class="eyebrow">Institutional Health</div><h3>Enable the change.</h3><p>Use faculty satisfaction measurement, organizational diagnostics, change readiness assessment, and shared governance development to inform and support institutional transformation.</p></article>
+      </div>
+      <div class="button-row"><a class="btn btn-primary" href="institutional-health.html">Explore Institutional Health</a><a class="btn btn-secondary" href="services.html">Services &amp; Contact</a></div>
     </div>
   </section>
 </main>
